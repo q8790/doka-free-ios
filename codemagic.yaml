@@ -26,6 +26,23 @@ workflows:
             clean build
           APP_PATH="$CM_BUILD_DIR/build/Build/Products/Release-iphoneos/DokaFree.app"
           test -d "$APP_PATH"
+          # Merge custom Info.plist keys (camera/photo/motion permissions, display name, orientations)
+          /usr/bin/python3 - "$APP_PATH/Info.plist" "$CM_BUILD_DIR/DokaFree/Info.plist" <<'PY'
+          import plistlib, sys
+          out, src = sys.argv[1], sys.argv[2]
+          with open(out, 'rb') as f: built = plistlib.load(f)
+          with open(src, 'rb') as f: custom = plistlib.load(f)
+          generated = {'CFBundleExecutable','CFBundleIdentifier','CFBundleName',
+                       'CFBundlePackageType','CFBundleInfoDictionaryVersion',
+                       'CFBundleSupportedPlatforms','CFBundleVersion',
+                       'CFBundleShortVersionString','MinimumOSVersion',
+                       'UIDeviceFamily','UIRequiredDeviceCapabilities'}
+          for k, v in custom.items():
+              if k not in generated:
+                  built[k] = v
+          with open(out, 'wb') as f: plistlib.dump(built, f)
+          print('merged Info.plist keys:', sorted(built.keys()))
+          PY
           cd "$(dirname "$APP_PATH")"
           rm -rf Payload
           mkdir Payload
