@@ -18,6 +18,9 @@ workflows:
         script: |
           set -ex
           cd "$CM_BUILD_DIR"
+          # xcodegen rewrites the plist at info.path with defaults; restore the tracked one
+          git checkout -- DokaFree/Info.plist
+          grep -q NSCameraUsageDescription DokaFree/Info.plist
           xcodebuild -project DokaFree.xcodeproj -scheme DokaFree \
             -configuration Release -sdk iphoneos \
             -destination 'generic/platform=iOS' \
