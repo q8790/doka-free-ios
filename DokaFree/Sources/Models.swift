@@ -342,6 +342,7 @@ public struct SubjectBox: Equatable, Sendable {
     public var label: String
     public var manual: Bool
     public var priority: Double
+    public var rawId: String? = nil   // 对应 Vision 原始框的跟踪标识
 
     public init(cx: Double, cy: Double, w: Double, h: Double,
                 kind: String, label: String, manual: Bool = false, priority: Double = 0) {
