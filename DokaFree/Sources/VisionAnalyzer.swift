@@ -101,7 +101,6 @@ final class VisionAnalyzer {
                 let small = self.downscale(ciImage, maxDim: 224)
                 let handler = VNImageRequestHandler(ciImage: small, options: [:])
                 let track = VNTrackObjectRequest(
-                    handler: handler,
                     trackedObservation: VNDetectedObjectObservation(boundingBox: rect)
                 )
                 track.trackingLevel = .fast
@@ -395,7 +394,7 @@ final class VisionAnalyzer {
         }
         let posA = alpha
         let sizeA = 0.42
-        let smooth = SubjectBox(
+        var smooth = SubjectBox(
             cx: last.cx + (candidate.cx - last.cx) * posA,
             cy: last.cy + (candidate.cy - last.cy) * posA,
             w: last.w + (candidate.w - last.w) * sizeA,
