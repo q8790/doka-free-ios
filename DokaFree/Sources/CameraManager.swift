@@ -35,6 +35,8 @@ final class CameraManager: NSObject, ObservableObject {
     @Published var flashMode: AVCaptureDevice.FlashMode = .off
     @Published var composition: CompositionState = .initial
     @Published var manualSubjectBox: SubjectBox? = nil
+    @Published var alignmentActive: Bool = false      // 「开始构图」后进入青色框进框引导
+    @Published var dismissedDistanceCard: Bool = false // 「无法后退，就这样构图」后隐藏距离卡
     @Published var filterRecommendations: [FilterRecommendation] = []
     @Published var showRecommendations: Bool = false
     @Published var lastCapturedPhotoId: String?
@@ -255,11 +257,33 @@ final class CameraManager: NSObject, ObservableObject {
         compositionMode = mode
         savePrefs()
         analyzer.resetTracking()
+        alignmentActive = false
+        dismissedDistanceCard = false
         if mode == .free {
             manualSubjectBox = nil
             pendingPickPoint = nil
         }
         showToast("已切换：\(mode.menuTitle)")
+    }
+
+    /// 开始构图：显示青色目标框与进框引导
+    func startAlignment() {
+        alignmentActive = true
+        dismissedDistanceCard = false
+        showToast("移动手机，让主体进入青色构图框")
+    }
+
+    /// 无法后退，就这样构图：隐藏距离卡，保留当前构图直接拍
+    func keepCurrentComposition() {
+        alignmentActive = false
+        dismissedDistanceCard = true
+        showToast("保持当前构图，直接按快门即可")
+    }
+
+    /// 应用拍法推荐：切换变焦
+    func applyShotPlan(_ plan: ShotPlan) {
+        applyZoom(plan.zoom)
+        showToast("已切换拍法：\(plan.name) · \(String(format: "%.1f", plan.zoom))x · \(plan.compLabel)")
     }
 
     func pickSubject(at point: NormalizedPoint) {
@@ -298,7 +322,7 @@ final class CameraManager: NSObject, ObservableObject {
         let p = AIPhotographer.byId(id)
         selectedFilterId = p.defaultFilterId
         // 摄影师与构图模式联动，但用户后续仍可手动切换构图模式
-        let linkedMode: CompositionMode = (id == "romy") ? .portrait : (id == "nick" ? .landscape : .auto)
+        let linkedMode: CompositionMode = (id == "romy") ? .portrait : (id == "nick" ? .landscape : (id == "mina" ? .food : .auto))
         compositionMode = linkedMode
         savePrefs()
         showToast("已切换 AI 摄影师 \(p.name)（\(p.role)）· \(linkedMode.menuTitle)")
@@ -470,6 +494,13 @@ extension CameraManager: AVCaptureVideoDataOutputSampleBufferDelegate {
             let newState = outcome.state
             if newState.locked && !self.wasLocked && self.enableHaptics {
                 self.lockHaptic.impactOccurred()
+            }
+            // 构图到位瞬间：自动应用 AI 推荐滤镜（对齐 Doka「已应用 F CC」体验）
+            if newState.locked && !self.wasLocked,
+               newState.recommendedFilterId != self.selectedFilterId {
+                let rec = FilmPreset.byId(newState.recommendedFilterId)
+                self.selectedFilterId = rec.id
+                self.showToast("已应用 \(rec.name) · \(rec.tag)")
             }
             self.wasLocked = newState.locked
             self.composition = newState

@@ -71,13 +71,15 @@ struct AROverlayView: View {
                             )
                         }
 
-                        // 4. 手动主体黄色四角框
-                        if let box = manualBox {
+                        // 4. 主体框（手动拖动优先，其次自动识别），黄色四角框
+                        let activeBox = manualBox ?? state.subjectBox
+                        if let box = activeBox {
                             let bw = box.w * w
                             let bh = box.h * h
                             let bx = box.cx * w - bw * 0.5
                             let by = box.cy * h - bh * 0.5
                             let corner = min(26, max(14, min(bw, bh) * 0.22))
+                            let lineWidth: CGFloat = manualBox != nil ? 3.0 : 2.2
 
                             var corners = Path()
                             corners.move(to: CGPoint(x: bx, y: by + corner))
@@ -92,16 +94,10 @@ struct AROverlayView: View {
                             corners.move(to: CGPoint(x: bx + bw - corner, y: by + bh))
                             corners.addLine(to: CGPoint(x: bx + bw, y: by + bh))
                             corners.addLine(to: CGPoint(x: bx + bw, y: by + bh - corner))
-                            ctx.stroke(corners, with: .color(amber), lineWidth: 3.0)
+                            ctx.stroke(corners, with: .color(amber), lineWidth: lineWidth)
 
                             let dotRect = CGRect(x: box.cx * w - 4, y: box.cy * h - 4, width: 8, height: 8)
                             ctx.fill(Path(ellipseIn: dotRect), with: .color(amber))
-                            let labelY = min(h - 46, by + bh + 12)
-                            var stem = Path()
-                            stem.move(to: CGPoint(x: box.cx * w, y: box.cy * h + 5))
-                            stem.addLine(to: CGPoint(x: box.cx * w, y: labelY))
-                            ctx.stroke(stem, with: .color(amber.opacity(0.85)), lineWidth: 1.2)
-                            ctx.fill(Path(ellipseIn: CGRect(x: box.cx * w - 2.5, y: labelY - 2.5, width: 5, height: 5)), with: .color(amber))
                         }
 
                         guard showAR, state.mode != .free else { return }
@@ -111,77 +107,94 @@ struct AROverlayView: View {
                         let sx = state.subject.x * w
                         let sy = state.subject.y * h
 
-                        // 5. 角度引导：彩色目标圆环 + 准星 + 指向箭头
-                        let dist = hypot(tx - sx, ty - sy)
-                        let pulse = sin(t * 4.5) * 2.0
-                        let radius: CGFloat = state.locked ? (26 + pulse * 0.5) : 24
+                        // 5. 青色构图目标框（圆角矩形，随场景大小变化）+ 进框进度
+                        if let frame = state.targetFrame {
+                            let fw = frame.w * w
+                            let fh = frame.h * h
+                            let fx = frame.cx * w - fw * 0.5
+                            let fy = frame.cy * h - fh * 0.5
+                            let radius = min(30, min(fw, fh) * 0.24)
+                            let rect = CGRect(x: fx, y: fy, width: fw, height: fh)
+                            let rectPath = Path(roundedRect: rect, cornerRadius: radius)
+                            let pulse = sin(t * 4.5) * 1.5
 
-                        if state.locked {
-                            let haloR = radius + 7
-                            ctx.stroke(
-                                Path(ellipseIn: CGRect(x: tx - haloR, y: ty - haloR, width: haloR * 2, height: haloR * 2)),
-                                with: .color(emerald.opacity(0.30)), lineWidth: 3
-                            )
+                            if state.locked {
+                                // 到位：翠绿发光框
+                                let halo = rect.insetBy(dx: -7 - pulse, dy: -7 - pulse)
+                                ctx.stroke(
+                                    Path(roundedRect: halo, cornerRadius: radius + 7),
+                                    with: .color(emerald.opacity(0.32)), lineWidth: 3.5
+                                )
+                                ctx.stroke(rectPath, with: .color(emerald), lineWidth: 3.0)
+                            } else {
+                                // 引导中：青色底框 + 进度弧
+                                ctx.stroke(rectPath, with: .color(cyan.opacity(0.28)), lineWidth: 2.4)
+                                let perimeter = 2.0 * (fw + fh)
+                                let progress = max(0.0, min(1.0, state.alignProgress))
+                                if progress > 0.02 {
+                                    ctx.stroke(
+                                        rectPath,
+                                        with: .color(cyan),
+                                        style: StrokeStyle(lineWidth: 3.2, lineCap: .round, dash: [perimeter * progress, perimeter])
+                                    )
+                                }
+                                // 四角刻度
+                                var ticks = Path()
+                                let tick: CGFloat = 10
+                                ticks.move(to: CGPoint(x: fx, y: fy + tick))
+                                ticks.addLine(to: CGPoint(x: fx, y: fy))
+                                ticks.addLine(to: CGPoint(x: fx + tick, y: fy))
+                                ticks.move(to: CGPoint(x: fx + fw - tick, y: fy))
+                                ticks.addLine(to: CGPoint(x: fx + fw, y: fy))
+                                ticks.addLine(to: CGPoint(x: fx + fw, y: fy + tick))
+                                ticks.move(to: CGPoint(x: fx + fw, y: fy + fh - tick))
+                                ticks.addLine(to: CGPoint(x: fx + fw, y: fy + fh))
+                                ticks.addLine(to: CGPoint(x: fx + fw - tick, y: fy + fh))
+                                ticks.move(to: CGPoint(x: fx + tick, y: fy + fh))
+                                ticks.addLine(to: CGPoint(x: fx, y: fy + fh))
+                                ticks.addLine(to: CGPoint(x: fx, y: fy + fh - tick))
+                                ctx.stroke(ticks, with: .color(cyan.opacity(0.9)), lineWidth: 2.0)
+                            }
+
+                            // 主体 -> 目标框 引导虚线与箭头
+                            let dist = hypot(tx - sx, ty - sy)
+                            if !state.locked && dist > 12 {
+                                var guide = Path()
+                                guide.move(to: CGPoint(x: sx, y: sy))
+                                guide.addLine(to: CGPoint(x: tx, y: ty))
+                                ctx.stroke(
+                                    guide,
+                                    with: .color(.white.opacity(0.62)),
+                                    style: StrokeStyle(lineWidth: 1.5, dash: [4, 5])
+                                )
+                                let ux = (tx - sx) / dist
+                                let uy = (ty - sy) / dist
+                                let headLen: CGFloat = 10
+                                let wing: CGFloat = 5
+                                let ax = tx - ux * 8
+                                let ay = ty - uy * 8
+                                var arrow = Path()
+                                arrow.move(to: CGPoint(x: ax - ux * headLen - uy * wing, y: ay - uy * headLen + ux * wing))
+                                arrow.addLine(to: CGPoint(x: ax, y: ay))
+                                arrow.addLine(to: CGPoint(x: ax - ux * headLen + uy * wing, y: ay - uy * headLen - ux * wing))
+                                ctx.stroke(arrow, with: .color(cyan), lineWidth: 2)
+                            }
                         }
 
-                        let ringColor: Color = state.locked ? emerald : (showAngleGuide ? cyan : Color.white.opacity(0.86))
-                        ctx.stroke(
-                            Path(ellipseIn: CGRect(x: tx - radius, y: ty - radius, width: radius * 2, height: radius * 2)),
-                            with: .color(ringColor), lineWidth: state.locked ? 2.8 : 2.2
-                        )
-
-                        var cross = Path()
-                        let tick: CGFloat = 6
-                        cross.move(to: CGPoint(x: tx - radius - tick, y: ty))
-                        cross.addLine(to: CGPoint(x: tx - radius + 2, y: ty))
-                        cross.move(to: CGPoint(x: tx + radius - 2, y: ty))
-                        cross.addLine(to: CGPoint(x: tx + radius + tick, y: ty))
-                        cross.move(to: CGPoint(x: tx, y: ty - radius - tick))
-                        cross.addLine(to: CGPoint(x: tx, y: ty - radius + 2))
-                        cross.move(to: CGPoint(x: tx, y: ty + radius - 2))
-                        cross.addLine(to: CGPoint(x: tx, y: ty + radius + tick))
-                        ctx.stroke(cross, with: .color(ringColor.opacity(0.9)), lineWidth: 1.5)
-
-                        if !state.locked && dist > 14 {
-                            var guide = Path()
-                            guide.move(to: CGPoint(x: sx, y: sy))
-                            guide.addLine(to: CGPoint(x: tx, y: ty))
-                            ctx.stroke(
-                                guide,
-                                with: .color(.white.opacity(0.62)),
-                                style: StrokeStyle(lineWidth: 1.5, dash: [4, 5])
-                            )
-
-                            let ux = (tx - sx) / dist
-                            let uy = (ty - sy) / dist
-                            let headLen: CGFloat = 10
-                            let wing: CGFloat = 5
-                            let ax = tx - ux * (radius + 3)
-                            let ay = ty - uy * (radius + 3)
-                            var arrow = Path()
-                            arrow.move(to: CGPoint(x: ax - ux * headLen - uy * wing, y: ay - uy * headLen + ux * wing))
-                            arrow.addLine(to: CGPoint(x: ax, y: ay))
-                            arrow.addLine(to: CGPoint(x: ax - ux * headLen + uy * wing, y: ay - uy * headLen - ux * wing))
-                            ctx.stroke(arrow, with: .color(cyan), lineWidth: 2)
-                        }
-
-                        // 主体准星
+                        // 6. 主体准星点
                         let dotR: CGFloat = state.locked ? 4.5 : 5.5
                         let dotRect = CGRect(x: sx - dotR, y: sy - dotR, width: dotR * 2, height: dotR * 2)
                         ctx.fill(Path(ellipseIn: dotRect), with: .color(state.locked ? emerald : amber))
-                        ctx.stroke(
-                            Path(ellipseIn: CGRect(x: sx - dotR - 4, y: sy - dotR - 4, width: (dotR + 4) * 2, height: (dotR + 4) * 2)),
-                            with: .color(.white.opacity(0.7)), lineWidth: 1
-                        )
                     }
                 }
 
-                // 主体拖动缩放标签（SwiftUI 文本，避免 Canvas 文本推断问题）
-                if let box = manualBox {
+                // SwiftUI 文本层：拍照主体标签（自动/手动主体通用，标签在框顶上方）
+                if let box = manualBox ?? state.subjectBox {
                     let w = geo.size.width
                     let h = geo.size.height
-                    let labelY = min(h - 48, (box.cy + box.h * 0.5) * h + 14)
-                    Text("拍照主体 · 拖动缩放")
+                    let topY = (box.cy - box.h * 0.5) * h
+                    let labelY = max(18, topY - 16)
+                    Text("拍照主体")
                         .font(.system(size: 12, weight: .semibold))
                         .foregroundColor(.black)
                         .padding(.horizontal, 11)
@@ -189,7 +202,7 @@ struct AROverlayView: View {
                         .background(Color(red: 0.984, green: 0.749, blue: 0.141))
                         .clipShape(Capsule())
                         .position(
-                            x: min(w - 80, max(80, box.cx * w)),
+                            x: min(w - 60, max(60, box.cx * w)),
                             y: labelY
                         )
                 }

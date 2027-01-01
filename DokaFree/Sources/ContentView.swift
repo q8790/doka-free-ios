@@ -243,6 +243,17 @@ struct ContentView: View {
         }
     }
 
+    private var modeIcon: String {
+        switch camera.compositionMode {
+        case .landscape: return "mountain.2"
+        case .portrait: return "person.crop.rectangle"
+        case .food: return "fork.knife"
+        case .animal: return "pawprint"
+        case .free: return "square.dashed"
+        case .auto: return "sparkles"
+        }
+    }
+
     private var hudTop: some View {
         VStack(spacing: 8) {
             HStack {
@@ -262,8 +273,7 @@ struct ContentView: View {
                     }
                 } label: {
                     HStack(spacing: 6) {
-                        Image(systemName: camera.compositionMode == .landscape ? "mountain.2" :
-                              (camera.compositionMode == .portrait ? "person.crop.rectangle" : "sparkles"))
+                        Image(systemName: modeIcon)
                             .font(.system(size: 11))
                         Text(camera.compositionMode.menuTitle)
                             .font(.system(size: 12, weight: .semibold))
@@ -295,50 +305,182 @@ struct ContentView: View {
                 .clipShape(Capsule())
             }
 
-            // 拍照角度引导卡片（截图 2 交互）
-            if showAngleGuide && camera.showAR && camera.compositionMode != .free {
+            // 阶段一：距离建议卡（识别到主体且未进入对齐）
+            if showAngleGuide && camera.showAR && camera.compositionMode != .free,
+               !camera.alignmentActive, !camera.dismissedDistanceCard, !camera.composition.locked,
+               let advice = camera.composition.distanceAdvice {
+                let badgeColor: Color = advice.status == "距离合适" ? accent :
+                    (advice.status == "再退一点" ? Color(hex: 0xF87171) : amber)
+                VStack(alignment: .leading, spacing: 7) {
+                    HStack(spacing: 8) {
+                        Text(AIPhotographer.byId(camera.selectedPhotographerId).initial)
+                            .font(.system(size: 11.5, weight: .bold))
+                            .foregroundColor(.black)
+                            .frame(width: 26, height: 26)
+                            .background(Color(hex: AIPhotographer.byId(camera.selectedPhotographerId).accentHex))
+                            .clipShape(Circle())
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text(AIPhotographer.byId(camera.selectedPhotographerId).name)
+                                .font(.system(size: 10.5, weight: .semibold))
+                                .foregroundColor(.gray)
+                            Text(advice.status)
+                                .font(.system(size: 16, weight: .bold))
+                                .foregroundColor(.white)
+                        }
+                        Spacer()
+                        Text(advice.badge)
+                            .font(.system(size: 11, weight: .semibold))
+                            .foregroundColor(.white)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 6)
+                            .background(badgeColor)
+                            .clipShape(Capsule())
+                    }
+                    Text(advice.detail)
+                        .font(.system(size: 12))
+                        .foregroundColor(.white.opacity(0.86))
+
+                    HStack {
+                        Text("最近建议距离")
+                            .font(.system(size: 9.5))
+                            .foregroundColor(.gray)
+                        Spacer()
+                        Text("最远建议距离")
+                            .font(.system(size: 9.5))
+                            .foregroundColor(.gray)
+                    }
+                    GeometryReader { g in
+                        ZStack(alignment: .leading) {
+                            Capsule().fill(Color.white.opacity(0.14)).frame(height: 4)
+                            Capsule().fill(badgeColor).frame(width: g.size.width * advice.progress, height: 4)
+                            Circle().fill(Color.white).frame(width: 9, height: 9)
+                                .offset(x: g.size.width * advice.progress - 4.5)
+                        }
+                    }
+                    .frame(height: 10)
+
+                    Button {
+                        camera.startAlignment()
+                    } label: {
+                        Text("开始构图")
+                            .font(.system(size: 14, weight: .semibold))
+                            .foregroundColor(.black)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 11)
+                            .background(Color.white)
+                            .clipShape(Capsule())
+                    }
+                    Button {
+                        camera.keepCurrentComposition()
+                    } label: {
+                        Text("无法后退，就这样构图")
+                            .font(.system(size: 13, weight: .semibold))
+                            .foregroundColor(.white)
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 10)
+                            .background(Color.white.opacity(0.1))
+                            .clipShape(Capsule())
+                    }
+                }
+                .padding(12)
+                .background(Color(hex: 0x17130E).opacity(0.93))
+                .overlay(RoundedRectangle(cornerRadius: 16).stroke(Color.white.opacity(0.14), lineWidth: 1))
+                .clipShape(RoundedRectangle(cornerRadius: 16))
+                .onTapGesture { showAngleGuide = false }
+            }
+
+            // 阶段二：进框对齐引导（开始构图后，未到位）
+            if showAngleGuide && camera.showAR && camera.compositionMode != .free,
+               camera.alignmentActive, !camera.composition.locked {
                 HStack(alignment: .center, spacing: 10) {
                     VStack(alignment: .leading, spacing: 3) {
                         HStack(spacing: 5) {
-                            Image(systemName: "scope")
+                            Image(systemName: "viewfinder")
                                 .font(.system(size: 10))
                                 .foregroundColor(cyan)
-                            Text("拍照角度引导 · \(camera.composition.detectionSource)")
+                            Text("构图对齐 · \(Int(camera.composition.alignProgress * 100))%")
                                 .font(.system(size: 10.5, weight: .semibold))
                                 .foregroundColor(.gray)
                         }
-                        Text("手机位置别动，转动手腕")
+                        Text("手机位置别动，移动取景")
                             .font(.system(size: 12.5, weight: .semibold))
                             .foregroundColor(.white)
-                        Text("让准星对准彩色圆环")
+                        Text("让主体进入青色构图框")
                             .font(.system(size: 12.5, weight: .semibold))
                             .foregroundColor(.white)
                     }
                     Spacer()
-                    HStack(spacing: 8) {
-                        Image(systemName: "iphone")
-                            .font(.system(size: 20))
+                    VStack(spacing: 3) {
+                        Image(systemName: "arrow.triangle.merge")
+                            .font(.system(size: 18))
+                            .foregroundColor(cyan)
+                        Text(camera.composition.angleCue)
+                            .font(.system(size: 9.5, weight: .medium))
                             .foregroundColor(.white.opacity(0.8))
-                        ZStack {
-                            Circle()
-                                .stroke(cyan, lineWidth: 1.8)
-                                .frame(width: 24, height: 24)
-                            Circle()
-                                .fill(cyan)
-                                .frame(width: 5, height: 5)
-                        }
+                            .frame(width: 120)
+                            .multilineTextAlignment(.center)
                     }
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 6)
-                    .background(Color.white.opacity(0.06))
-                    .clipShape(RoundedRectangle(cornerRadius: 10))
                 }
                 .padding(.horizontal, 12)
                 .padding(.vertical, 9)
                 .background(Color.black.opacity(0.74))
-                .overlay(RoundedRectangle(cornerRadius: 14).stroke(Color.white.opacity(0.12), lineWidth: 1))
+                .overlay(RoundedRectangle(cornerRadius: 14).stroke(cyan.opacity(0.4), lineWidth: 1))
                 .clipShape(RoundedRectangle(cornerRadius: 14))
                 .onTapGesture { showAngleGuide = false }
+            }
+
+            // 阶段三：构图到位 · 拍法推荐
+            if camera.composition.locked && !camera.composition.shotPlans.isEmpty {
+                VStack(alignment: .leading, spacing: 8) {
+                    HStack(spacing: 8) {
+                        Text(AIPhotographer.byId(camera.selectedPhotographerId).initial)
+                            .font(.system(size: 11.5, weight: .bold))
+                            .foregroundColor(.black)
+                            .frame(width: 26, height: 26)
+                            .background(Color(hex: AIPhotographer.byId(camera.selectedPhotographerId).accentHex))
+                            .clipShape(Circle())
+                        VStack(alignment: .leading, spacing: 1) {
+                            Text("\(AIPhotographer.byId(camera.selectedPhotographerId).name) 的 \(camera.composition.shotPlans.count) 种拍法")
+                                .font(.system(size: 13, weight: .bold))
+                                .foregroundColor(.white)
+                            Text("可以逐个试拍，多拍几种更容易出片")
+                                .font(.system(size: 10.5))
+                                .foregroundColor(.gray)
+                        }
+                        Spacer()
+                        Image(systemName: "checkmark.seal.fill")
+                            .font(.system(size: 16))
+                            .foregroundColor(accent)
+                    }
+                    HStack(spacing: 8) {
+                        ForEach(Array(camera.composition.shotPlans.enumerated()), id: \.element.id) { idx, plan in
+                            Button {
+                                camera.applyShotPlan(plan)
+                            } label: {
+                                VStack(spacing: 3) {
+                                    Text("\(idx == 0 ? "①" : "②") \(plan.name)")
+                                        .font(.system(size: 12.5, weight: .semibold))
+                                        .foregroundColor(.white)
+                                    Text(String(format: "%.1fx", plan.zoom))
+                                        .font(.system(size: 11, weight: .bold))
+                                        .foregroundColor(accent)
+                                    Text(plan.compLabel)
+                                        .font(.system(size: 9.5))
+                                        .foregroundColor(.gray)
+                                }
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 8)
+                                .background(Color.white.opacity(0.07))
+                                .overlay(RoundedRectangle(cornerRadius: 12).stroke(Color.white.opacity(0.16), lineWidth: 1))
+                                .clipShape(RoundedRectangle(cornerRadius: 12))
+                            }
+                        }
+                    }
+                }
+                .padding(12)
+                .background(Color(hex: 0x0E1712).opacity(0.94))
+                .overlay(RoundedRectangle(cornerRadius: 16).stroke(accent.opacity(0.5), lineWidth: 1))
+                .clipShape(RoundedRectangle(cornerRadius: 16))
             }
 
             // AI 实时滤镜推荐芯片
@@ -877,7 +1019,7 @@ struct SettingsSheetView: View {
                     Toggle("绿圈锁定与快门触觉震动", isOn: $camera.enableHaptics)
                 }
                 Section("关于") {
-                    Text("Doka Free · 纯本地运行 · 无订阅无内购\nVision 人像/人物/风景识别、地平线检测、主体点选与胶片渲染均在 iPhone 本地完成。")
+                    Text("Doka Free · 纯本地运行 · 无订阅无内购\nVision 人像/人物/动物/风景识别、美食构图、主体点选、距离建议、进框式构图引导与 19 款胶片滤镜渲染均在 iPhone 本地完成。")
                         .font(.footnote)
                         .foregroundColor(.gray)
                 }

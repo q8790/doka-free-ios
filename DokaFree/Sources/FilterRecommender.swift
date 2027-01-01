@@ -6,8 +6,9 @@ public enum FilterRecommender {
     private static let sceneWeights: [SceneKind: [String: Double]] = [
         .portrait: ["doka_portrait": 26, "kodak_portra": 18, "agfa_vista": 9, "fuji_chrome": 4],
         .landscape: ["agfa_vista": 24, "fuji_chrome": 20, "kodak_gold": 12, "kodak_portra": 5],
-        .food: ["kodak_gold": 26, "kodak_portra": 17, "agfa_vista": 8],
-        .street: ["fuji_neg": 24, "ilford_hp5": 16, "fuji_chrome": 12, "cinestill_800t": 7],
+        .food: ["kodak_gold": 26, "kodak_portra": 17, "superia": 12, "agfa_vista": 8],
+        .animal: ["fuji_velvia": 20, "ektar": 16, "kodak_portra": 12, "leica_m": 8],
+        .street: ["fuji_neg": 24, "ilford_hp5": 16, "trix": 10, "fuji_chrome": 12, "cinestill_800t": 7],
         .night: ["cinestill_800t": 30, "fuji_neg": 9, "ilford_hp5": 8],
         .still: ["kodak_portra": 16, "fuji_chrome": 16, "agfa_vista": 12, "kodak_gold": 8]
     ]
@@ -29,6 +30,8 @@ public enum FilterRecommender {
             return photographerId == "romy" ? "doka_portrait" : "kodak_portra"
         case .food:
             return "kodak_gold"
+        case .animal:
+            return "fuji_velvia"
         case .landscape:
             return w > 0.08 ? "kodak_gold" : "agfa_vista"
         case .street:
@@ -77,6 +80,8 @@ public enum FilterRecommender {
             // 2. 手动构图模式加权
             if mode == .portrait && (preset.id == "doka_portrait" || preset.id == "kodak_portra") { s += 6 }
             if mode == .landscape && (preset.id == "agfa_vista" || preset.id == "fuji_chrome") { s += 6 }
+            if mode == .food && (preset.id == "kodak_gold" || preset.id == "superia") { s += 6 }
+            if mode == .animal && (preset.id == "fuji_velvia" || preset.id == "ektar") { s += 6 }
 
             // 3. 曝光互补
             let idealEV = (0.48 - l) * 0.55
@@ -104,13 +109,14 @@ public enum FilterRecommender {
             if contrast < 0.14 && p.contrast <= 1.06 { s += 4 }
 
             // 6. 像素语义特征
-            if stats.skinRatio > 0.16 && (preset.id == "doka_portrait" || preset.id == "kodak_portra") {
+            if stats.skinRatio > 0.16 && (preset.id == "doka_portrait" || preset.id == "kodak_portra" || preset.id == "kodak_portra800") {
                 s += 7
                 if preset.id == "doka_portrait" { reason = "检测到肤色区域，柔化高光更显气色" }
             }
-            if stats.greenRatio > 0.24 && (preset.id == "agfa_vista" || preset.id == "fuji_chrome") {
+            if stats.greenRatio > 0.24 && (preset.id == "agfa_vista" || preset.id == "fuji_chrome" || preset.id == "fuji_velvia" || preset.id == "ektar") {
                 s += 6
                 if preset.id == "agfa_vista" { reason = "植被与远景占比高，通透青绿更出片" }
+                if preset.id == "fuji_velvia" { reason = "植被浓郁，Velvia 浓艳色彩最对味" }
             }
             if stats.blueRatio > 0.24 && (preset.id == "cinestill_800t" || preset.id == "fuji_chrome") {
                 s += 5

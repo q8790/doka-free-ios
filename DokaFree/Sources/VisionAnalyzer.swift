@@ -84,11 +84,12 @@ final class VisionAnalyzer {
 
             let faceReq = VNDetectFaceRectanglesRequest()
             let humanReq = VNDetectHumanRectanglesRequest()
+            let animalReq = VNRecognizeAnimalsRequest()
             let saliencyReq = VNGenerateAttentionBasedSaliencyImageRequest()
             let horizonReq = VNDetectHorizonRequest()
 
             let handler = VNImageRequestHandler(ciImage: small, options: [:])
-            try? handler.perform([faceReq, humanReq, saliencyReq, horizonReq])
+            try? handler.perform([faceReq, humanReq, animalReq, saliencyReq, horizonReq])
 
             let stats = FilterRecommender.computeStats(from: small, context: self.ciContext)
             let horizonRows = self.rowLuminance(from: small)
@@ -128,6 +129,24 @@ final class VisionAnalyzer {
                         h: Double(bb.height),
                         kind: "person", label: "人物",
                         priority: 88 + Double(human.confidence)
+                    ))
+                }
+            }
+
+            if let animals = animalReq.results {
+                for animal in animals.prefix(2) {
+                    guard let top = animal.labels.first else { continue }
+                    let bb = animal.boundingBox
+                    // 动物框外扩一点，保证头尾完整
+                    let w = min(0.92, Double(bb.width) * 1.18)
+                    let h = min(0.92, Double(bb.height) * 1.18)
+                    let cx = Double(bb.midX)
+                    let cy = 1.0 - Double(bb.midY)
+                    let zhName = top.identifier == "cat" ? "猫咪" : (top.identifier == "dog" ? "狗狗" : "动物")
+                    candidates.append(SubjectBox(
+                        cx: cx, cy: cy, w: w, h: h,
+                        kind: "animal", label: zhName,
+                        priority: 94 + Double(animal.confidence) * Double(top.confidence)
                     ))
                 }
             }
@@ -195,7 +214,7 @@ final class VisionAnalyzer {
 
             let isLandscapeLikely = request.mode == .landscape ||
                 (request.mode == .auto && !manualLocked &&
-                 activeBox?.kind != "face" && activeBox?.kind != "person" &&
+                 activeBox?.kind != "face" && activeBox?.kind != "person" && activeBox?.kind != "animal" &&
                  (visionStats.upperSkyRatio > 0.14 || (horizonY != nil && horizonConfidence > 0.28)))
 
             if isLandscapeLikely && !manualLocked {

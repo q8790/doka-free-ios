@@ -104,6 +104,96 @@ public struct FilmPreset: Identifiable, Sendable {
             )
         ),
         FilmPreset(
+            id: "leica_m", name: "Leica M", tag: "德味浓郁",
+            swatchHex: (0x8C9BAB, 0x2E3440),
+            params: FilmParams(
+                exposure: 0.0, contrast: 1.22, saturation: 0.86, warmth: -0.06, tint: -0.03,
+                fade: 0.015, grain: 0.05, vignette: 0.34, halation: 0.05, mono: false,
+                shadowRGB: (0.0, 0.02, 0.045), highlightRGB: (0.015, 0.01, 0.0)
+            )
+        ),
+        FilmPreset(
+            id: "kodak_portra800", name: "Portra 800", tag: "暖调厚润",
+            swatchHex: (0xE8B48F, 0x8A5A3C),
+            params: FilmParams(
+                exposure: 0.08, contrast: 1.10, saturation: 1.0, warmth: 0.17, tint: 0.04,
+                fade: 0.05, grain: 0.07, vignette: 0.24, halation: 0.14, mono: false,
+                shadowRGB: (0.025, 0.018, 0.008), highlightRGB: (0.07, 0.045, 0.015)
+            )
+        ),
+        FilmPreset(
+            id: "fuji_velvia", name: "Velvia 50", tag: "风景浓艳",
+            swatchHex: (0x2F9E6E, 0x1D3557),
+            params: FilmParams(
+                exposure: 0.0, contrast: 1.24, saturation: 1.22, warmth: 0.02, tint: -0.01,
+                fade: 0.01, grain: 0.03, vignette: 0.22, halation: 0.04, mono: false,
+                shadowRGB: (0.0, 0.02, 0.02), highlightRGB: (0.02, 0.03, 0.01)
+            )
+        ),
+        FilmPreset(
+            id: "fuji_provia", name: "Provia 100", tag: "清丽正片",
+            swatchHex: (0xA8DADC, 0x457B9D),
+            params: FilmParams(
+                exposure: 0.06, contrast: 1.12, saturation: 1.02, warmth: -0.03, tint: 0.0,
+                fade: 0.02, grain: 0.025, vignette: 0.18, halation: 0.05, mono: false,
+                shadowRGB: (0.005, 0.015, 0.025), highlightRGB: (0.02, 0.025, 0.02)
+            )
+        ),
+        FilmPreset(
+            id: "kodachrome", name: "Kodachrome 64", tag: "时代色彩",
+            swatchHex: (0xD95D39, 0x3D405B),
+            params: FilmParams(
+                exposure: 0.02, contrast: 1.18, saturation: 0.92, warmth: 0.06, tint: 0.01,
+                fade: 0.02, grain: 0.045, vignette: 0.28, halation: 0.07, mono: false,
+                shadowRGB: (0.015, 0.01, 0.02), highlightRGB: (0.05, 0.035, 0.015)
+            )
+        ),
+        FilmPreset(
+            id: "trix", name: "Tri-X 400", tag: "高反黑白",
+            swatchHex: (0xEDEDED, 0x0A0A0A),
+            params: FilmParams(
+                exposure: 0.05, contrast: 1.30, saturation: 0.0, warmth: 0.0, tint: 0.0,
+                fade: 0.03, grain: 0.09, vignette: 0.30, halation: 0.05, mono: true,
+                shadowRGB: (0.008, 0.008, 0.008), highlightRGB: (0.02, 0.02, 0.02)
+            )
+        ),
+        FilmPreset(
+            id: "polaroid_600", name: "Polaroid 600", tag: "拍立得",
+            swatchHex: (0xF4E1D2, 0x7A9E9F),
+            params: FilmParams(
+                exposure: 0.18, contrast: 0.94, saturation: 0.82, warmth: 0.10, tint: 0.06,
+                fade: 0.09, grain: 0.05, vignette: 0.36, halation: 0.18, mono: false,
+                shadowRGB: (0.04, 0.035, 0.03), highlightRGB: (0.06, 0.05, 0.04)
+            )
+        ),
+        FilmPreset(
+            id: "superia", name: "Superia 400", tag: "日系日常",
+            swatchHex: (0xBEE3DB, 0xF6BD60),
+            params: FilmParams(
+                exposure: 0.10, contrast: 1.05, saturation: 1.04, warmth: 0.03, tint: 0.04,
+                fade: 0.035, grain: 0.05, vignette: 0.20, halation: 0.08, mono: false,
+                shadowRGB: (0.01, 0.02, 0.02), highlightRGB: (0.04, 0.035, 0.02)
+            )
+        ),
+        FilmPreset(
+            id: "ektar", name: "Ektar 100", tag: "细腻风光",
+            swatchHex: (0xE76F51, 0x2A9D8F),
+            params: FilmParams(
+                exposure: 0.04, contrast: 1.16, saturation: 1.14, warmth: 0.01, tint: 0.0,
+                fade: 0.015, grain: 0.02, vignette: 0.16, halation: 0.05, mono: false,
+                shadowRGB: (0.005, 0.008, 0.012), highlightRGB: (0.03, 0.03, 0.02)
+            )
+        ),
+        FilmPreset(
+            id: "lomo", name: "Lomo 复古", tag: "暗角玩具",
+            swatchHex: (0xFFB703, 0x623005),
+            params: FilmParams(
+                exposure: 0.06, contrast: 1.20, saturation: 1.18, warmth: 0.12, tint: 0.05,
+                fade: 0.03, grain: 0.07, vignette: 0.48, halation: 0.15, mono: false,
+                shadowRGB: (0.03, 0.01, 0.0), highlightRGB: (0.08, 0.055, 0.0)
+            )
+        ),
+        FilmPreset(
             id: "natural", name: "原图直出", tag: "真实还原",
             swatchHex: (0xE5E7EB, 0x6B7280),
             params: FilmParams(
@@ -193,6 +283,8 @@ public enum CompositionMode: String, CaseIterable, Identifiable, Sendable {
     case auto = "自动识别构图"
     case landscape = "适用于风景构图"
     case portrait = "适用于人像构图"
+    case food = "适用于美食构图"
+    case animal = "适用于动物构图"
     case free = "自由构图"
 
     public var id: String { rawValue }
@@ -202,6 +294,8 @@ public enum CompositionMode: String, CaseIterable, Identifiable, Sendable {
         case .auto: return "自动识别构图"
         case .landscape: return "适用于风景构图"
         case .portrait: return "适用于人像构图"
+        case .food: return "适用于美食构图"
+        case .animal: return "适用于动物构图"
         case .free: return "自由构图"
         }
     }
@@ -211,6 +305,8 @@ public enum CompositionMode: String, CaseIterable, Identifiable, Sendable {
         case .auto: return "自动"
         case .landscape: return "风景"
         case .portrait: return "人像"
+        case .food: return "美食"
+        case .animal: return "动物"
         case .free: return "自由"
         }
     }
@@ -220,6 +316,7 @@ public enum SceneKind: String, Sendable {
     case portrait = "人像"
     case landscape = "风景"
     case food = "美食"
+    case animal = "动物"
     case street = "街拍"
     case night = "夜景"
     case still = "静物"
@@ -341,6 +438,43 @@ public struct CompositionInput: Sendable {
     }
 }
 
+/// 距离建议（对齐 Doka：再退一点 / 距离合适 / 可以近一点 + 最近最远建议距离）
+public struct DistanceAdvice: Equatable, Sendable {
+    public var status: String        // 再退一点 / 距离合适 / 可以近一点
+    public var badge: String         // 需后退 / 距离合适 / 可近一点
+    public var detail: String        // 补充说明
+    public var estMeters: Double     // 估算当前距离
+    public var minMeters: Double     // 最近建议距离
+    public var maxMeters: Double     // 最远建议距离
+    public var progress: Double      // 0=太近 1=太远
+
+    public init(status: String, badge: String, detail: String,
+                estMeters: Double, minMeters: Double, maxMeters: Double, progress: Double) {
+        self.status = status
+        self.badge = badge
+        self.detail = detail
+        self.estMeters = estMeters
+        self.minMeters = minMeters
+        self.maxMeters = maxMeters
+        self.progress = progress
+    }
+}
+
+/// 拍法推荐（对齐 Doka：① 全身 1.4x · 右三分法 ② 七分身 2.2x · 中心构图）
+public struct ShotPlan: Identifiable, Equatable, Sendable {
+    public var id: String
+    public var name: String          // 全身 / 七分身 / 半身 / 特写 / 广角…
+    public var zoom: Double
+    public var compLabel: String     // 右三分法 / 中心构图 / 三分法…
+
+    public init(id: String, name: String, zoom: Double, compLabel: String) {
+        self.id = id
+        self.name = name
+        self.zoom = zoom
+        self.compLabel = compLabel
+    }
+}
+
 public struct CompositionState: Equatable, Sendable {
     public var mode: CompositionMode
     public var scene: SceneKind
@@ -360,6 +494,11 @@ public struct CompositionState: Equatable, Sendable {
     public var recommendedFilterId: String
     public var horizonY: Double?
     public var detectionSource: String
+    // 进框式构图引导（新增，均有默认值保持兼容）
+    public var targetFrame: SubjectBox? = nil   // 青色目标框
+    public var alignProgress: Double = 0        // 0..1 进框进度
+    public var distanceAdvice: DistanceAdvice? = nil
+    public var shotPlans: [ShotPlan] = []
 
     public static let initial = CompositionState(
         mode: .auto,
@@ -373,7 +512,7 @@ public struct CompositionState: Equatable, Sendable {
         score: 72,
         locked: false,
         cue: "正在扫描画面构图…",
-        angleCue: "转动手腕让准星对准彩色圆环",
+        angleCue: "正在识别主体…",
         angleDelta: NormalizedPoint(x: 0, y: 0),
         recommendedZoom: 1.0,
         autoZoomTarget: nil,
@@ -407,13 +546,17 @@ public enum CompositionSolver {
         let skyRatio = max(input.upperSkyRatio, stats.upperSkyRatio)
         let hasPerson = input.hasFace || input.subjectBox?.kind == "face" || input.subjectBox?.kind == "person"
 
-        // 1. 场景识别：手动模式优先；自动模式以 Vision 人像/人体 + 天空/地平线为准
+        // 1. 场景识别：手动模式优先；自动模式以 Vision 人像/人体/动物 + 天空/地平线为准
         let scene: SceneKind
         switch input.mode {
         case .landscape:
             scene = .landscape
         case .portrait:
             scene = .portrait
+        case .food:
+            scene = .food
+        case .animal:
+            scene = .animal
         case .free:
             scene = .still
         case .auto:
@@ -421,6 +564,8 @@ public enum CompositionSolver {
                 scene = .night
             } else if hasPerson {
                 scene = .portrait
+            } else if input.subjectBox?.kind == "animal" {
+                scene = .animal
             } else if skyRatio > 0.14 || stats.horizonY != nil {
                 scene = .landscape
             } else if input.meanLuminance < 0.24 {
@@ -434,7 +579,7 @@ public enum CompositionSolver {
             }
         }
 
-        // 2. 构图目标点（彩色圆环）
+        // 2. 构图目标点与青色目标框尺寸
         let target = chooseTarget(
             mode: input.mode,
             photographerId: input.photographerId,
@@ -442,58 +587,69 @@ public enum CompositionSolver {
             subject: input.subject,
             horizonY: stats.horizonY
         )
+        let frameSize = idealFrameSize(for: scene)
+        let targetFrame = SubjectBox(
+            cx: target.x, cy: target.y,
+            w: frameSize.w, h: frameSize.h,
+            kind: "target", label: "构图框"
+        )
         let dx = target.x - input.subject.x
         let dy = target.y - input.subject.y
         let dist = hypot(dx, dy)
 
-        // 3. 评分：位置 + 水平 + 主体占比
-        let alignScore = clamp(1.0 - dist / 0.36, 0, 1) * 68.0
-        let levelPenalty = max(0.0, abs(input.tiltDeg) - 1.5) / 14.0
-        let levelScore = clamp(1.0 - levelPenalty, 0, 1) * 22.0
-        let framingIdeal = (scene == .landscape || input.photographerId == "nick") ? 0.55 : 0.42
-        let frameScore = clamp(1.0 - abs(input.subjectFillRatio - framingIdeal) / 0.45, 0, 1) * 10.0
-        let score = Int(clamp(alignScore + levelScore + frameScore, 15, 100).rounded())
-
+        // 3. 进框式对齐判定：主体中心靠近目标框中心 + 主体大小接近目标框
+        let centerScore = clamp(1.0 - dist / 0.13, 0, 1)
+        let sizeScore: Double
+        let sizeRatio: Double
+        if let box = input.subjectBox {
+            sizeRatio = max(0.1, box.h / frameSize.h)
+            sizeScore = clamp(1.0 - abs(sizeRatio - 1.0) / 0.55, 0, 1)
+        } else {
+            let idealFill = idealFillRatio(for: scene)
+            sizeRatio = input.subjectFillRatio / max(0.05, idealFill * frameSize.h * 2.2)
+            sizeScore = clamp(1.0 - abs(input.subjectFillRatio - idealFill) / 0.5, 0, 1)
+        }
+        let alignProgress = clamp(0.62 * centerScore + 0.38 * sizeScore, 0, 1)
         let levelOk = abs(input.tiltDeg) <= 2.5
-        let posTol = input.mode == .landscape ? 0.085 : 0.068
-        let posOk = dist <= posTol
-        let locked = input.mode != .free && score >= 84 && levelOk &&
-            ((scene == .landscape || input.photographerId == "nick") ? abs(dy) <= 0.10 : posOk)
+        let aligned = alignProgress >= 0.86
+        let locked = input.mode != .free && aligned && levelOk
 
-        // 4. 文字引导（角度引导 + 移动引导）
+        // 4. 评分：进框进度 + 水平
+        let levelBonus = levelOk ? 5.0 : 0.0
+        let score = Int(clamp(18 + alignProgress * 77 + levelBonus, 15, 100).rounded())
+
+        // 5. 文字引导（移动手机让主体进框，不再依赖转手腕）
         let angleCue: String
         if locked {
             angleCue = "构图到位 · 按下快门"
         } else if abs(input.tiltDeg) > 3.2 {
-            angleCue = input.tiltDeg > 0 ? "逆时针微调手腕，拉平地平线" : "顺时针微调手腕，拉平地平线"
-        } else if dist > posTol {
+            angleCue = input.tiltDeg > 0 ? "手机向左倾斜过大，向右调平" : "手机向右倾斜过大，向左调平"
+        } else if centerScore < 0.94 {
             if abs(dx) >= abs(dy) {
-                angleCue = dx > 0 ? "手腕微向左转，让准星对准圆环" : "手腕微向右转，让准星对准圆环"
+                angleCue = dx > 0 ? "主体偏左 · 手机向左平移" : "主体偏右 · 手机向右平移"
             } else {
-                angleCue = dy > 0 ? "手机微向下压，让准星对准圆环" : "手机微向上抬，让准星对准圆环"
+                angleCue = dy > 0 ? "主体偏上 · 手机向上平移" : "主体偏下 · 手机向下平移"
             }
+        } else if sizeScore < 0.9 {
+            angleCue = sizeRatio > 1.0 ? "主体偏大 · 后退或缩小变焦" : "主体偏小 · 靠近或开启自动缩放"
         } else {
-            angleCue = "保持角度，准星对准圆环"
+            angleCue = "移动手机 · 让主体进入青色框"
         }
 
         let cue: String
         if locked {
             cue = "构图完美 · 按下快门"
         } else if abs(input.tiltDeg) > 3.2 {
-            cue = input.tiltDeg > 0 ? "逆时针微调水平" : "顺时针微调水平"
-        } else if dist > posTol {
-            if abs(dx) >= abs(dy) {
-                cue = dx > 0 ? "镜头微向左移，对准彩色圆环" : "镜头微向右移，对准彩色圆环"
-            } else {
-                cue = dy > 0 ? "镜头微向上抬，对准彩色圆环" : "镜头微向下压，对准彩色圆环"
-            }
-        } else if input.subjectFillRatio < 0.22 && scene != .landscape {
-            cue = "离主体稍近一点，或开启自动缩放"
+            cue = input.tiltDeg > 0 ? "逆时针调平手机" : "顺时针调平手机"
+        } else if centerScore < 0.94 {
+            cue = "移动手机，让主体对准青色构图框"
+        } else if sizeScore < 0.9 {
+            cue = sizeRatio > 1.0 ? "主体偏大，后退一点更从容" : "主体偏小，靠近一点更突出"
         } else {
-            cue = "转动手腕微调角度，让准星对准圆环"
+            cue = "保持稳定，主体即将进入构图框"
         }
 
-        // 5. 推荐变焦 & 自动缩放目标
+        // 6. 推荐变焦 & AI 主体自动缩放
         let recommendedZoom = chooseZoom(
             mode: input.mode,
             scene: scene,
@@ -508,18 +664,19 @@ public enum CompositionSolver {
             let desiredFill: Double
             if input.manualLocked, let box = input.subjectBox {
                 desiredFill = clamp(max(box.h, sqrt(box.area)), 0.18, 0.52)
-            } else if scene == .portrait {
-                desiredFill = 0.30
-            } else if scene == .food {
-                desiredFill = 0.34
             } else {
-                desiredFill = 0.0   // 风景不做主体缩放，保留广角
+                switch scene {
+                case .portrait: desiredFill = 0.34
+                case .animal: desiredFill = 0.30
+                case .food: desiredFill = 0.36
+                case .still, .street, .night: desiredFill = 0.30
+                case .landscape: desiredFill = 0.0   // 风景保留广角
+                }
             }
             if desiredFill > 0.01 {
                 let currentFill = max(0.06, input.subjectFillRatio)
                 let raw = input.currentZoom * sqrt(desiredFill / currentFill)
                 let clamped = clamp(raw, 0.5, 3.0)
-                // 死区：0.82x ~ 1.22x 内不抖动
                 let ratio = clamped / max(0.1, input.currentZoom)
                 if ratio > 1.22 || ratio < 0.82 {
                     autoZoomTarget = clamped
@@ -527,7 +684,49 @@ public enum CompositionSolver {
             }
         }
 
-        // 6. 实时推荐滤镜
+        // 7. 距离建议（人像 / 动物 / 美食，主体框可见时）
+        var advice: DistanceAdvice? = nil
+        if scene == .portrait || scene == .animal || scene == .food {
+            let ideal = idealFillRatio(for: scene)
+            let fill = max(0.08, input.subjectFillRatio)
+            let base: Double
+            let label: String
+            switch scene {
+            case .portrait: base = 1.05; label = "人物"
+            case .animal: base = 0.85; label = "动物"
+            default: base = 0.36; label = "美食"
+            }
+            let est = base / fill
+            let idealEst = base / ideal
+            let minM = idealEst * 0.70
+            let maxM = idealEst * 1.60
+            let status: String
+            let badge: String
+            let detail: String
+            if fill > ideal * 1.20 {
+                status = "再退一点"
+                badge = "需后退"
+                detail = "约\(String(format: "%.1f", est))米 · 给\(label)周围多留些空间，能准备更多拍法"
+            } else if fill < ideal * 0.80 {
+                status = "可以近一点"
+                badge = "可近一点"
+                detail = "约\(String(format: "%.1f", est))米 · 靠近一些，\(label)会更突出"
+            } else {
+                status = "距离合适"
+                badge = "距离合适"
+                detail = "约\(String(format: "%.1f", est))米 · 可继续后退，\(label)会更完整"
+            }
+            advice = DistanceAdvice(
+                status: status, badge: badge, detail: detail,
+                estMeters: est, minMeters: minM, maxMeters: maxM,
+                progress: clamp((est - minM) / max(0.01, maxM - minM), 0, 1)
+            )
+        }
+
+        // 8. 拍法推荐（对齐后逐个试拍）
+        let plans = shotPlans(for: scene)
+
+        // 9. 实时推荐滤镜
         let recFilter = FilterRecommender.pickLiveFilter(
             scene: scene,
             stats: stats,
@@ -540,10 +739,11 @@ public enum CompositionSolver {
         if input.manualLocked { source = "手动主体" }
         else if input.subjectBox?.kind == "face" { source = "Vision 人像" }
         else if input.subjectBox?.kind == "person" { source = "Vision 人物" }
+        else if input.subjectBox?.kind == "animal" { source = "Vision 动物" }
         else if input.subjectBox?.kind == "object" { source = "Vision 主体" }
         else { source = "本地识别" }
 
-        return CompositionState(
+        var state = CompositionState(
             mode: input.mode,
             scene: scene,
             subject: NormalizedPoint(x: clamp(input.subject.x, 0.06, 0.94), y: clamp(input.subject.y, 0.06, 0.94)),
@@ -563,6 +763,76 @@ public enum CompositionSolver {
             horizonY: stats.horizonY,
             detectionSource: source
         )
+        state.targetFrame = targetFrame
+        state.alignProgress = alignProgress
+        state.distanceAdvice = advice
+        state.shotPlans = plans
+        return state
+    }
+
+    /// 各场景构图框理想尺寸（归一化宽高）
+    private static func idealFrameSize(for scene: SceneKind) -> (w: Double, h: Double) {
+        switch scene {
+        case .portrait: return (0.46, 0.62)
+        case .animal: return (0.54, 0.54)
+        case .food: return (0.54, 0.54)
+        case .landscape: return (0.74, 0.34)
+        case .street: return (0.44, 0.48)
+        case .night: return (0.44, 0.48)
+        case .still: return (0.46, 0.46)
+        }
+    }
+
+    private static func idealFillRatio(for scene: SceneKind) -> Double {
+        switch scene {
+        case .portrait: return 0.40
+        case .animal: return 0.38
+        case .food: return 0.48
+        case .street, .night: return 0.32
+        case .still: return 0.38
+        case .landscape: return 0.55
+        }
+    }
+
+    /// 场景拍法推荐（与 Doka「N 种拍法」一致）
+    private static func shotPlans(for scene: SceneKind) -> [ShotPlan] {
+        switch scene {
+        case .portrait:
+            return [
+                ShotPlan(id: "p_full", name: "全身", zoom: 1.4, compLabel: "右三分法"),
+                ShotPlan(id: "p_seven", name: "七分身", zoom: 2.2, compLabel: "中心构图")
+            ]
+        case .animal:
+            return [
+                ShotPlan(id: "a_close", name: "特写", zoom: 2.2, compLabel: "三分法"),
+                ShotPlan(id: "a_half", name: "半身", zoom: 1.4, compLabel: "中心构图")
+            ]
+        case .food:
+            return [
+                ShotPlan(id: "f_top", name: "45° 俯拍", zoom: 1.5, compLabel: "中心构图"),
+                ShotPlan(id: "f_close", name: "平拍特写", zoom: 2.2, compLabel: "中心构图")
+            ]
+        case .landscape:
+            return [
+                ShotPlan(id: "l_wide", name: "广角三分", zoom: 1.0, compLabel: "三分地平线"),
+                ShotPlan(id: "l_tele", name: "长焦压缩", zoom: 2.0, compLabel: "居中构图")
+            ]
+        case .street:
+            return [
+                ShotPlan(id: "s_env", name: "环境人景", zoom: 1.0, compLabel: "三分法"),
+                ShotPlan(id: "s_close", name: "人文特写", zoom: 2.0, compLabel: "中心构图")
+            ]
+        case .night:
+            return [
+                ShotPlan(id: "n_amb", name: "夜景氛围", zoom: 1.0, compLabel: "三分法"),
+                ShotPlan(id: "n_light", name: "灯光特写", zoom: 2.0, compLabel: "中心构图")
+            ]
+        case .still:
+            return [
+                ShotPlan(id: "st_c", name: "中心静物", zoom: 1.5, compLabel: "中心构图"),
+                ShotPlan(id: "st_flat", name: "俯拍平铺", zoom: 1.8, compLabel: "居中构图")
+            ]
+        }
     }
 
     private static func chooseTarget(
@@ -575,6 +845,10 @@ public enum CompositionSolver {
         if mode == .portrait || photographerId == "romy" || scene == .portrait {
             let tx = subject.x < 0.45 ? (1.0 / 3.0) : (subject.x > 0.55 ? (2.0 / 3.0) : 0.5)
             return NormalizedPoint(x: tx, y: 0.35)
+        }
+        if scene == .animal || mode == .animal {
+            let tx = subject.x < 0.42 ? (1.0 / 3.0) : (subject.x > 0.58 ? (2.0 / 3.0) : 0.5)
+            return NormalizedPoint(x: tx, y: 0.42)
         }
         if mode == .landscape || photographerId == "nick" || scene == .landscape {
             let ty: Double
@@ -615,10 +889,13 @@ public enum CompositionSolver {
             return skyRatio > 0.35 ? 0.5 : 1.0
         }
         if mode == .portrait || (mode == .auto && (scene == .portrait || photographerId == "romy")) {
-            return fillRatio < 0.26 ? 3.0 : 2.0
+            return clamp(sqrt(0.42 / max(0.06, fillRatio)), 1.0, 3.0)
+        }
+        if scene == .animal || mode == .animal {
+            return clamp(sqrt(0.38 / max(0.06, fillRatio)), 1.0, 3.0)
         }
         if scene == .food || photographerId == "mina" {
-            return 2.0
+            return clamp(sqrt(0.48 / max(0.06, fillRatio)), 1.0, 3.0)
         }
         return fillRatio < 0.22 ? 2.0 : 1.0
     }
