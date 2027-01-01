@@ -180,21 +180,22 @@ struct ContentView: View {
                                 .onEnded { _ in lastMagnify = 1.0 }
                         )
                         .onChanged { value in
+                            let drag = value.first
                             if !pressStarted {
                                 pressStarted = true
-                                pressLocation = value.startLocation
+                                pressLocation = drag.startLocation
                                 pressTime = CFAbsoluteTimeGetCurrent()
                                 if let box = camera.manualSubjectBox,
-                                   value.startLocation.x >= (box.cx - box.w * 0.5) * fitW,
-                                   value.startLocation.x <= (box.cx + box.w * 0.5) * fitW,
-                                   value.startLocation.y >= (box.cy - box.h * 0.5) * fitH,
-                                   value.startLocation.y <= (box.cy + box.h * 0.5) * fitH {
+                                   drag.startLocation.x >= (box.cx - box.w * 0.5) * fitW,
+                                   drag.startLocation.x <= (box.cx + box.w * 0.5) * fitW,
+                                   drag.startLocation.y >= (box.cy - box.h * 0.5) * fitH,
+                                   drag.startLocation.y <= (box.cy + box.h * 0.5) * fitH {
                                     draggingBox = true
                                 }
                             }
                             if draggingBox, let start = pressLocation {
-                                let cx = (start.x + value.translation.width) / max(1, fitW)
-                                let cy = (start.y + value.translation.height) / max(1, fitH)
+                                let cx = (start.x + drag.translation.width) / max(1, fitW)
+                                let cy = (start.y + drag.translation.height) / max(1, fitH)
                                 camera.adjustManualSubject(center: NormalizedPoint(x: cx, y: cy))
                             }
                         }
@@ -205,10 +206,10 @@ struct ContentView: View {
                                 draggingBox = false
                             }
                             if draggingBox { return }
-                            let moved = hypot(value.translation.width, value.translation.height)
-                            let held = CFAbsoluteTimeGetCurrent() - pressTime
+                            let drag = value.first
+                            let moved = hypot(drag.translation.width, drag.translation.height)
                             guard moved < 16 else { return }
-                            let loc = value.startLocation
+                            let loc = drag.startLocation
                             let norm = NormalizedPoint(
                                 x: min(1, max(0, loc.x / max(1, fitW))),
                                 y: min(1, max(0, loc.y / max(1, fitH)))
@@ -220,7 +221,6 @@ struct ContentView: View {
                             DispatchQueue.main.asyncAfter(deadline: .now() + 0.65) {
                                 focusPoint = nil
                             }
-                            _ = held
                         }
                 )
 

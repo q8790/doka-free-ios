@@ -346,6 +346,7 @@ public struct CompositionState: Equatable, Sendable {
     public var scene: SceneKind
     public var subject: NormalizedPoint
     public var subjectBox: SubjectBox?
+    public var subjectFillRatio: Double
     public var target: NormalizedPoint          // 彩色目标圆环位置
     public var tiltDeg: Double
     public var levelOk: Bool
@@ -365,6 +366,7 @@ public struct CompositionState: Equatable, Sendable {
         scene: .still,
         subject: NormalizedPoint(x: 0.5, y: 0.5),
         subjectBox: nil,
+        subjectFillRatio: 0.38,
         target: NormalizedPoint(x: 0.5, y: 0.35),
         tiltDeg: 0,
         levelOk: true,
@@ -546,6 +548,7 @@ public enum CompositionSolver {
             scene: scene,
             subject: NormalizedPoint(x: clamp(input.subject.x, 0.06, 0.94), y: clamp(input.subject.y, 0.06, 0.94)),
             subjectBox: input.subjectBox?.clamped(),
+            subjectFillRatio: input.subjectFillRatio,
             target: target,
             tiltDeg: (input.tiltDeg * 10).rounded() / 10,
             levelOk: levelOk,

@@ -97,7 +97,7 @@ final class VisionAnalyzer {
             // 1. 收集候选主体框（UI 左上角原点）
             var candidates: [SubjectBox] = []
 
-            if let faces = faceReq.results as? [VNFaceObservation] {
+            if let faces = faceReq.results {
                 for face in faces.prefix(2) {
                     let bb = face.boundingBox
                     // 人脸框外扩到头肩，定位点仍以脸部中心为准
@@ -118,7 +118,7 @@ final class VisionAnalyzer {
                 }
             }
 
-            if let humans = humanReq.results as? [VNHumanObservation] {
+            if let humans = humanReq.results {
                 for human in humans.prefix(3) {
                     let bb = human.boundingBox
                     candidates.append(SubjectBox(
@@ -277,7 +277,7 @@ final class VisionAnalyzer {
                 pendingCount = 0
                 return candidate
             }
-            return last
+            return lastBox
         }
         let a = 0.38
         let smooth = SubjectBox(

@@ -57,7 +57,7 @@ public enum FilterRecommender {
             var reason = preset.tag
 
             // 1. 场景先验
-            if let w = sceneWeights[scene][preset.id] {
+            if let w = sceneWeights[scene]?[preset.id] {
                 s += w
                 if w >= 16 {
                     switch preset.id {
