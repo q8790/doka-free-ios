@@ -180,7 +180,7 @@ struct ContentView: View {
                                 .onEnded { _ in lastMagnify = 1.0 }
                         )
                         .onChanged { value in
-                            let drag = value.first
+                            guard let drag = value.first else { return }
                             if !pressStarted {
                                 pressStarted = true
                                 pressLocation = drag.startLocation
@@ -206,7 +206,7 @@ struct ContentView: View {
                                 draggingBox = false
                             }
                             if draggingBox { return }
-                            let drag = value.first
+                            guard let drag = value.first else { return }
                             let moved = hypot(drag.translation.width, drag.translation.height)
                             guard moved < 16 else { return }
                             let loc = drag.startLocation
