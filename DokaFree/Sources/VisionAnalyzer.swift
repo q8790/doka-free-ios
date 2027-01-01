@@ -101,7 +101,7 @@ final class VisionAnalyzer {
                 let small = self.downscale(ciImage, maxDim: 224)
                 let handler = VNImageRequestHandler(ciImage: small, options: [:])
                 let track = VNTrackObjectRequest(
-                    trackedObservation: VNDetectedObjectObservation(boundingBox: rect)
+                    detectedObjectObservation: VNDetectedObjectObservation(boundingBox: rect)
                 )
                 track.trackingLevel = .fast
                 try? handler.perform([track])
