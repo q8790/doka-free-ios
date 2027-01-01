@@ -1,1 +1,199 @@
-aW1wb3J0IFN3aWZ0VUkKCnN0cnVjdCBBUk92ZXJsYXlWaWV3OiBWaWV3IHsKICAgIGxldCBzdGF0ZTogQ29tcG9zaXRpb25TdGF0ZQogICAgbGV0IG1hbnVhbEJveDogU3ViamVjdEJveD8KICAgIGxldCBzaG93R3JpZDogQm9vbAogICAgbGV0IHNob3dBUjogQm9vbAogICAgbGV0IHNob3dBbmdsZUd1aWRlOiBCb29sCgogICAgdmFyIGJvZHk6IHNvbWUgVmlldyB7CiAgICAgICAgVGltZWxpbmVWaWV3KC5hbmltYXRpb24obWluaW11bUludGVydmFsOiAxLjAgLyAzMC4wKSkgeyB0aW1lbGluZSBpbgogICAgICAgICAgICBsZXQgdCA9IHRpbWVsaW5lLmRhdGUudGltZUludGVydmFsU2luY2VSZWZlcmVuY2VEYXRlCiAgICAgICAgICAgIENhbnZhcyB7IGN0eCwgc2l6ZSBpbgogICAgICAgICAgICAgICAgbGV0IHcgPSBzaXplLndpZHRoCiAgICAgICAgICAgICAgICBsZXQgaCA9IHNpemUuaGVpZ2h0CgogICAgICAgICAgICAgICAgLy8gMS4g5LiJ5YiG5p6E5Zu+572R5qC8CiAgICAgICAgICAgICAgICBpZiBzaG93R3JpZCB7CiAgICAgICAgICAgICAgICAgICAgdmFyIGdyaWQgPSBQYXRoKCkKICAgICAgICAgICAgICAgICAgICBncmlkLm1vdmUodG86IENHUG9pbnQoeDogdyAvIDMsIHk6IDApKQogICAgICAgICAgICAgICAgICAgIGdyaWQuYWRkTGluZSh0bzogQ0dQb2ludCh4OiB3IC8gMywgeTogaCkpCiAgICAgICAgICAgICAgICAgICAgZ3JpZC5tb3ZlKHRvOiBDR1BvaW50KHg6IHcgKiAyIC8gMywgeTogMCkpCiAgICAgICAgICAgICAgICAgICAgZ3JpZC5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IHcgKiAyIC8gMywgeTogaCkpCiAgICAgICAgICAgICAgICAgICAgZ3JpZC5tb3ZlKHRvOiBDR1BvaW50KHg6IDAsIHk6IGggLyAzKSkKICAgICAgICAgICAgICAgICAgICBncmlkLmFkZExpbmUodG86IENHUG9pbnQoeDogdywgeTogaCAvIDMpKQogICAgICAgICAgICAgICAgICAgIGdyaWQubW92ZSh0bzogQ0dQb2ludCh4OiAwLCB5OiBoICogMiAvIDMpKQogICAgICAgICAgICAgICAgICAgIGdyaWQuYWRkTGluZSh0bzogQ0dQb2ludCh4OiB3LCB5OiBoICogMiAvIDMpKQogICAgICAgICAgICAgICAgICAgIGN0eC5zdHJva2UoZ3JpZCwgd2l0aDogLmNvbG9yKC53aGl0ZS5vcGFjaXR5KDAuMTUpKSwgbGluZVdpZHRoOiAwLjc1KQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGxldCBlbWVyYWxkID0gQ29sb3IocmVkOiAwLjIwNCwgZ3JlZW46IDAuODI3LCBibHVlOiAwLjYwMCkKICAgICAgICAgICAgICAgIGxldCBjeWFuID0gQ29sb3IocmVkOiAwLjMwLCBncmVlbjogMC44OCwgYmx1ZTogMC45OCkKICAgICAgICAgICAgICAgIGxldCBhbWJlciA9IENvbG9yKHJlZDogMC45ODQsIGdyZWVuOiAwLjc0OSwgYmx1ZTogMC4xNDEpCgogICAgICAgICAgICAgICAgLy8gMi4g5Lit5aSu5YWJ6L205bCP5Y2B5a2X77yI5ouN5pGE5Lit5b+D77yJCiAgICAgICAgICAgICAgICBsZXQgY3ggPSB3ICogMC41CiAgICAgICAgICAgICAgICBsZXQgY3kgPSBoICogMC41CiAgICAgICAgICAgICAgICB2YXIgYXhpcyA9IFBhdGgoKQogICAgICAgICAgICAgICAgYXhpcy5tb3ZlKHRvOiBDR1BvaW50KHg6IGN4IC0gNiwgeTogY3kpKQogICAgICAgICAgICAgICAgYXhpcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGN4IC0gMiwgeTogY3kpKQogICAgICAgICAgICAgICAgYXhpcy5tb3ZlKHRvOiBDR1BvaW50KHg6IGN4ICsgMiwgeTogY3kpKQogICAgICAgICAgICAgICAgYXhpcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGN4ICsgNiwgeTogY3kpKQogICAgICAgICAgICAgICAgYXhpcy5tb3ZlKHRvOiBDR1BvaW50KHg6IGN4LCB5OiBjeSAtIDYpKQogICAgICAgICAgICAgICAgYXhpcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGN4LCB5OiBjeSAtIDIpKQogICAgICAgICAgICAgICAgYXhpcy5tb3ZlKHRvOiBDR1BvaW50KHg6IGN4LCB5OiBjeSArIDIpKQogICAgICAgICAgICAgICAgYXhpcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGN4LCB5OiBjeSArIDYpKQogICAgICAgICAgICAgICAgY3R4LnN0cm9rZShheGlzLCB3aXRoOiAuY29sb3IoLndoaXRlLm9wYWNpdHkoMC40NSkpLCBsaW5lV2lkdGg6IDEuMikKCiAgICAgICAgICAgICAgICAvLyAzLiDmsLTlubPku6oKICAgICAgICAgICAgICAgIGlmIHNob3dBUiB7CiAgICAgICAgICAgICAgICAgICAgbGV0IGhhbGZMZW4gPSBtaW4odywgaCkgKiAwLjEzCiAgICAgICAgICAgICAgICAgICAgdmFyIHRpY2tzID0gUGF0aCgpCiAgICAgICAgICAgICAgICAgICAgdGlja3MubW92ZSh0bzogQ0dQb2ludCh4OiBjeCAtIGhhbGZMZW4gLSAxMiwgeTogY3kpKQogICAgICAgICAgICAgICAgICAgIHRpY2tzLmFkZExpbmUodG86IENHUG9pbnQoeDogY3ggLSBoYWxmTGVuIC0gNCwgeTogY3kpKQogICAgICAgICAgICAgICAgICAgIHRpY2tzLm1vdmUodG86IENHUG9pbnQoeDogY3ggKyBoYWxmTGVuICsgNCwgeTogY3kpKQogICAgICAgICAgICAgICAgICAgIHRpY2tzLmFkZExpbmUodG86IENHUG9pbnQoeDogY3ggKyBoYWxmTGVuICsgMTIsIHk6IGN5KSkKICAgICAgICAgICAgICAgICAgICBjdHguc3Ryb2tlKHRpY2tzLCB3aXRoOiAuY29sb3IoLndoaXRlLm9wYWNpdHkoMC4yOCkpLCBsaW5lV2lkdGg6IDEuMykKCiAgICAgICAgICAgICAgICAgICAgdmFyIGxldmVsQ3R4ID0gY3R4CiAgICAgICAgICAgICAgICAgICAgbGV2ZWxDdHgudHJhbnNsYXRlQnkoeDogY3gsIHk6IGN5KQogICAgICAgICAgICAgICAgICAgIGxldmVsQ3R4LnJvdGF0ZShieTogLmRlZ3JlZXMoc3RhdGUudGlsdERlZykpCiAgICAgICAgICAgICAgICAgICAgdmFyIGJhciA9IFBhdGgoKQogICAgICAgICAgICAgICAgICAgIGJhci5tb3ZlKHRvOiBDR1BvaW50KHg6IC1oYWxmTGVuLCB5OiAwKSkKICAgICAgICAgICAgICAgICAgICBiYXIuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBoYWxmTGVuLCB5OiAwKSkKICAgICAgICAgICAgICAgICAgICBsZXZlbEN0eC5zdHJva2UoCiAgICAgICAgICAgICAgICAgICAgICAgIGJhciwKICAgICAgICAgICAgICAgICAgICAgICAgd2l0aDogLmNvbG9yKHN0YXRlLmxldmVsT2sgPyBlbWVyYWxkIDogLndoaXRlLm9wYWNpdHkoMC43MikpLAogICAgICAgICAgICAgICAgICAgICAgICBsaW5lV2lkdGg6IHN0YXRlLmxldmVsT2sgPyAyLjAgOiAxLjQKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9CgogICAgICAgICAgICAgICAgLy8gNC4g5omL5Yqo5Li75L2T6buE6Imy5Zub6KeS5qGGCiAgICAgICAgICAgICAgICBpZiBsZXQgYm94ID0gbWFudWFsQm94IHsKICAgICAgICAgICAgICAgICAgICBsZXQgYncgPSBib3gudyAqIHcKICAgICAgICAgICAgICAgICAgICBsZXQgYmggPSBib3guaCAqIGgKICAgICAgICAgICAgICAgICAgICBsZXQgYnggPSBib3guY3ggKiB3IC0gYncgKiAwLjUKICAgICAgICAgICAgICAgICAgICBsZXQgYnkgPSBib3guY3kgKiBoIC0gYmggKiAwLjUKICAgICAgICAgICAgICAgICAgICBsZXQgY29ybmVyID0gbWluKDI2LCBtYXgoMTQsIG1pbihidywgYmgpICogMC4yMikpCgogICAgICAgICAgICAgICAgICAgIHZhciBjb3JuZXJzID0gUGF0aCgpCiAgICAgICAgICAgICAgICAgICAgLy8g5bem5LiKCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5tb3ZlKHRvOiBDR1BvaW50KHg6IGJ4LCB5OiBieSArIGNvcm5lcikpCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGJ4LCB5OiBieSkpCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IGJ4ICsgY29ybmVyLCB5OiBieSkpCiAgICAgICAgICAgICAgICAgICAgLy8g5Y+z5LiKCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5tb3ZlKHRvOiBDR1BvaW50KHg6IGJ4ICsgYncgLSBjb3JuZXIsIHk6IGJ5KSkKICAgICAgICAgICAgICAgICAgICBjb3JuZXJzLmFkZExpbmUodG86IENHUG9pbnQoeDogYnggKyBidywgeTogYnkpKQogICAgICAgICAgICAgICAgICAgIGNvcm5lcnMuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBieCArIGJ3LCB5OiBieSArIGNvcm5lcikpCiAgICAgICAgICAgICAgICAgICAgLy8g5bem5LiLCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5tb3ZlKHRvOiBDR1BvaW50KHg6IGJ4LCB5OiBieSArIGJoIC0gY29ybmVyKSkKICAgICAgICAgICAgICAgICAgICBjb3JuZXJzLmFkZExpbmUodG86IENHUG9pbnQoeDogYngsIHk6IGJ5ICsgYmgpKQogICAgICAgICAgICAgICAgICAgIGNvcm5lcnMuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBieCArIGNvcm5lciwgeTogYnkgKyBiaCkpCiAgICAgICAgICAgICAgICAgICAgLy8g5Y+z5LiLCiAgICAgICAgICAgICAgICAgICAgY29ybmVycy5tb3ZlKHRvOiBDR1BvaW50KHg6IGJ4ICsgYncgLSBjb3JuZXIsIHk6IGJ5ICsgYmgpKQogICAgICAgICAgICAgICAgICAgIGNvcm5lcnMuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBieCArIGJ3LCB5OiBieSArIGJoKSkKICAgICAgICAgICAgICAgICAgICBjb3JuZXJzLmFkZExpbmUodG86IENHUG9pbnQoeDogYnggKyBidywgeTogYnkgKyBiaCAtIGNvcm5lcikpCiAgICAgICAgICAgICAgICAgICAgY3R4LnN0cm9rZShjb3JuZXJzLCB3aXRoOiAuY29sb3IoYW1iZXIpLCBsaW5lV2lkdGg6IDMuMCkKCiAgICAgICAgICAgICAgICAgICAgLy8g5Li75L2T5Lit5b+D54K5ICsg5byV5a+857q/5Yiw5LiL5pa56IO25ZuKCiAgICAgICAgICAgICAgICAgICAgbGV0IGRvdFJlY3QgPSBDR1JlY3QoeDogYm94LmN4ICogdyAtIDQsIHk6IGJveC5jeSAqIGggLSA0LCB3aWR0aDogOCwgaGVpZ2h0OiA4KQogICAgICAgICAgICAgICAgICAgIGN0eC5maWxsKFBhdGgoZWxsaXBzZUluOiBkb3RSZWN0KSwgd2l0aDogLmNvbG9yKGFtYmVyKSkKICAgICAgICAgICAgICAgICAgICBsZXQgbGFiZWxZID0gbWluKGggLSAyMCwgYnkgKyBiaCArIDEwKQogICAgICAgICAgICAgICAgICAgIHZhciBzdGVtID0gUGF0aCgpCiAgICAgICAgICAgICAgICAgICAgc3RlbS5tb3ZlKHRvOiBDR1BvaW50KHg6IGJveC5jeCAqIHcsIHk6IGJveC5jeSAqIGggKyA1KSkKICAgICAgICAgICAgICAgICAgICBzdGVtLmFkZExpbmUodG86IENHUG9pbnQoeDogYm94LmN4ICogdywgeTogbGFiZWxZKSkKICAgICAgICAgICAgICAgICAgICBjdHguc3Ryb2tlKHN0ZW0sIHdpdGg6IC5jb2xvcihhbWJlci5vcGFjaXR5KDAuODUpKSwgbGluZVdpZHRoOiAxLjIpCiAgICAgICAgICAgICAgICAgICAgY3R4LmZpbGwoUGF0aChlbGxpcHNlSW46IENHUmVjdCh4OiBib3guY3ggKiB3IC0gMi41LCB5OiBsYWJlbFkgLSAyLjUsIHdpZHRoOiA1LCBoZWlnaHQ6IDUpKSwgd2l0aDogLmNvbG9yKGFtYmVyKSkKCiAgICAgICAgICAgICAgICAgICAgbGV0IGF0dHJzOiBbTlNBdHRyaWJ1dGVkU3RyaW5nLktleTogQW55XSA9IFsKICAgICAgICAgICAgICAgICAgICAgICAgLmZvbnQ6IFVJRm9udC5zeXN0ZW1Gb250KG9mU2l6ZTogMTIsIHdlaWdodDogLnNlbWlib2xkKSwKICAgICAgICAgICAgICAgICAgICAgICAgLmZvcmVncm91bmRDb2xvcjogVUlDb2xvci5ibGFjawogICAgICAgICAgICAgICAgICAgIF0KICAgICAgICAgICAgICAgICAgICBsZXQgbGFiZWwgPSBOU0F0dHJpYnV0ZWRTdHJpbmcoc3RyaW5nOiAi5ouN54Wn5Li75L2TIMK3IOaLluWKqOe8qeaUviIsIGF0dHJpYnV0ZXM6IGF0dHJzKQogICAgICAgICAgICAgICAgICAgIGxldCB0ZXh0U2l6ZSA9IGxhYmVsLnNpemUoKQogICAgICAgICAgICAgICAgICAgIGxldCBwaWxsVyA9IHRleHRTaXplLndpZHRoICsgMjAKICAgICAgICAgICAgICAgICAgICBsZXQgcGlsbEggPSB0ZXh0U2l6ZS5oZWlnaHQgKyAxMgogICAgICAgICAgICAgICAgICAgIHZhciBwaWxsWCA9IGJveC5jeCAqIHcgLSBwaWxsVyAqIDAuNQogICAgICAgICAgICAgICAgICAgIHBpbGxYID0gbWluKHcgLSBwaWxsVyAtIDgsIG1heCg4LCBwaWxsWCkpCiAgICAgICAgICAgICAgICAgICAgbGV0IHBpbGxZID0gbWluKGggLSBwaWxsSCAtIDgsIGxhYmVsWSArIDQpCiAgICAgICAgICAgICAgICAgICAgbGV0IHBpbGxSZWN0ID0gQ0dSZWN0KHg6IHBpbGxYLCB5OiBwaWxsWSwgd2lkdGg6IHBpbGxXLCBoZWlnaHQ6IHBpbGxIKQogICAgICAgICAgICAgICAgICAgIGN0eC5maWxsKFBhdGgocm91bmRlZFJlY3Q6IHBpbGxSZWN0LCBjb3JuZXJSYWRpdXM6IHBpbGxIICogMC41KSwgd2l0aDogLmNvbG9yKGFtYmVyKSkKICAgICAgICAgICAgICAgICAgICBjdHguZHJhdyhsYWJlbCwgYXQ6IENHUG9pbnQoeDogcGlsbFggKyAxMCwgeTogcGlsbFkgKyA2KSkKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBndWFyZCBzaG93QVIsIHN0YXRlLm1vZGUgIT0gLmZyZWUgZWxzZSB7IHJldHVybiB9CgogICAgICAgICAgICAgICAgbGV0IHR4ID0gc3RhdGUudGFyZ2V0LnggKiB3CiAgICAgICAgICAgICAgICBsZXQgdHkgPSBzdGF0ZS50YXJnZXQueSAqIGgKICAgICAgICAgICAgICAgIGxldCBzeCA9IHN0YXRlLnN1YmplY3QueCAqIHcKICAgICAgICAgICAgICAgIGxldCBzeSA9IHN0YXRlLnN1YmplY3QueSAqIGgKCiAgICAgICAgICAgICAgICAvLyA1LiDop5LluqblvJXlr7zvvJrlvanoibLnm67moIflnIbnjq8gKyDlh4bmmJ8gKyDmjIflkJHnrq3lpLQKICAgICAgICAgICAgICAgIGxldCBkaXN0ID0gaHlwb3QodHggLSBzeCwgdHkgLSBzeSkKICAgICAgICAgICAgICAgIGxldCBwdWxzZSA9IHNpbih0ICogNC41KSAqIDIuMAogICAgICAgICAgICAgICAgbGV0IHJhZGl1czogQ0dGbG9hdCA9IHN0YXRlLmxvY2tlZCA/ICgyNiArIHB1bHNlICogMC41KSA6IDI0CgogICAgICAgICAgICAgICAgaWYgc3RhdGUubG9ja2VkIHsKICAgICAgICAgICAgICAgICAgICBsZXQgaGFsb1IgPSByYWRpdXMgKyA3CiAgICAgICAgICAgICAgICAgICAgY3R4LnN0cm9rZSgKICAgICAgICAgICAgICAgICAgICAgICAgUGF0aChlbGxpcHNlSW46IENHUmVjdCh4OiB0eCAtIGhhbG9SLCB5OiB0eSAtIGhhbG9SLCB3aWR0aDogaGFsb1IgKiAyLCBoZWlnaHQ6IGhhbG9SICogMikpLAogICAgICAgICAgICAgICAgICAgICAgICB3aXRoOiAuY29sb3IoZW1lcmFsZC5vcGFjaXR5KDAuMzApKSwgbGluZVdpZHRoOiAzCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAgICAgIGxldCByaW5nQ29sb3IgPSBzdGF0ZS5sb2NrZWQgPyBlbWVyYWxkIDogKHNob3dBbmdsZUd1aWRlID8gY3lhbiA6IC53aGl0ZS5vcGFjaXR5KDAuODYpKQogICAgICAgICAgICAgICAgY3R4LnN0cm9rZSgKICAgICAgICAgICAgICAgICAgICBQYXRoKGVsbGlwc2VJbjogQ0dSZWN0KHg6IHR4IC0gcmFkaXVzLCB5OiB0eSAtIHJhZGl1cywgd2lkdGg6IHJhZGl1cyAqIDIsIGhlaWdodDogcmFkaXVzICogMikpLAogICAgICAgICAgICAgICAgICAgIHdpdGg6IC5jb2xvcihyaW5nQ29sb3IpLCBsaW5lV2lkdGg6IHN0YXRlLmxvY2tlZCA/IDIuOCA6IDIuMgogICAgICAgICAgICAgICAgKQoKICAgICAgICAgICAgICAgIHZhciBjcm9zcyA9IFBhdGgoKQogICAgICAgICAgICAgICAgbGV0IHRpY2s6IENHRmxvYXQgPSA2CiAgICAgICAgICAgICAgICBjcm9zcy5tb3ZlKHRvOiBDR1BvaW50KHg6IHR4IC0gcmFkaXVzIC0gdGljaywgeTogdHkpKQogICAgICAgICAgICAgICAgY3Jvc3MuYWRkTGluZSh0bzogQ0dQb2ludCh4OiB0eCAtIHJhZGl1cyArIDIsIHk6IHR5KSkKICAgICAgICAgICAgICAgIGNyb3NzLm1vdmUodG86IENHUG9pbnQoeDogdHggKyByYWRpdXMgLSAyLCB5OiB0eSkpCiAgICAgICAgICAgICAgICBjcm9zcy5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IHR4ICsgcmFkaXVzICsgdGljaywgeTogdHkpKQogICAgICAgICAgICAgICAgY3Jvc3MubW92ZSh0bzogQ0dQb2ludCh4OiB0eCwgeTogdHkgLSByYWRpdXMgLSB0aWNrKSkKICAgICAgICAgICAgICAgIGNyb3NzLmFkZExpbmUodG86IENHUG9pbnQoeDogdHgsIHk6IHR5IC0gcmFkaXVzICsgMikpCiAgICAgICAgICAgICAgICBjcm9zcy5tb3ZlKHRvOiBDR1BvaW50KHg6IHR4LCB5OiB0eSArIHJhZGl1cyAtIDIpKQogICAgICAgICAgICAgICAgY3Jvc3MuYWRkTGluZSh0bzogQ0dQb2ludCh4OiB0eCwgeTogdHkgKyByYWRpdXMgKyB0aWNrKSkKICAgICAgICAgICAgICAgIGN0eC5zdHJva2UoY3Jvc3MsIHdpdGg6IC5jb2xvcihyaW5nQ29sb3Iub3BhY2l0eSgwLjkpKSwgbGluZVdpZHRoOiAxLjUpCgogICAgICAgICAgICAgICAgaWYgIXN0YXRlLmxvY2tlZCAmJiBkaXN0ID4gMTQgewogICAgICAgICAgICAgICAgICAgIHZhciBndWlkZSA9IFBhdGgoKQogICAgICAgICAgICAgICAgICAgIGd1aWRlLm1vdmUodG86IENHUG9pbnQoeDogc3gsIHk6IHN5KSkKICAgICAgICAgICAgICAgICAgICBndWlkZS5hZGRMaW5lKHRvOiBDR1BvaW50KHg6IHR4LCB5OiB0eSkpCiAgICAgICAgICAgICAgICAgICAgY3R4LnN0cm9rZSgKICAgICAgICAgICAgICAgICAgICAgICAgZ3VpZGUsCiAgICAgICAgICAgICAgICAgICAgICAgIHdpdGg6IC5jb2xvcigud2hpdGUub3BhY2l0eSgwLjYyKSksCiAgICAgICAgICAgICAgICAgICAgICAgIHN0eWxlOiBTdHJva2VTdHlsZShsaW5lV2lkdGg6IDEuNSwgZGFzaDogWzQsIDVdKQogICAgICAgICAgICAgICAgICAgICkKCiAgICAgICAgICAgICAgICAgICAgLy8g5pa55ZCR566t5aS077yI5LuO5YeG5pif5oyH5ZCR5ZyG546v77yJCiAgICAgICAgICAgICAgICAgICAgbGV0IHV4ID0gKHR4IC0gc3gpIC8gZGlzdAogICAgICAgICAgICAgICAgICAgIGxldCB1eSA9ICh0eSAtIHN5KSAvIGRpc3QKICAgICAgICAgICAgICAgICAgICBsZXQgaGVhZExlbjogQ0dGbG9hdCA9IDEwCiAgICAgICAgICAgICAgICAgICAgbGV0IHdpbmc6IENHRmxvYXQgPSA1CiAgICAgICAgICAgICAgICAgICAgbGV0IGF4ID0gdHggLSB1eCAqIChyYWRpdXMgKyAzKQogICAgICAgICAgICAgICAgICAgIGxldCBheSA9IHR5IC0gdXkgKiAocmFkaXVzICsgMykKICAgICAgICAgICAgICAgICAgICB2YXIgYXJyb3cgPSBQYXRoKCkKICAgICAgICAgICAgICAgICAgICBhcnJvdy5tb3ZlKHRvOiBDR1BvaW50KHg6IGF4IC0gdXggKiBoZWFkTGVuIC0gdXkgKiB3aW5nLCB5OiBheSAtIHV5ICogaGVhZExlbiArIHV4ICogd2luZykpCiAgICAgICAgICAgICAgICAgICAgYXJyb3cuYWRkTGluZSh0bzogQ0dQb2ludCh4OiBheCwgeTogYXkpKQogICAgICAgICAgICAgICAgICAgIGFycm93LmFkZExpbmUodG86IENHUG9pbnQoeDogYXggLSB1eCAqIGhlYWRMZW4gKyB1eSAqIHdpbmcsIHk6IGF5IC0gdXkgKiBoZWFkTGVuIC0gdXggKiB3aW5nKSkKICAgICAgICAgICAgICAgICAgICBjdHguc3Ryb2tlKGFycm93LCB3aXRoOiAuY29sb3IoY3lhbiksIGxpbmVXaWR0aDogMikKICAgICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICAvLyDkuLvkvZPlh4bmmJ8KICAgICAgICAgICAgICAgIGxldCBkb3RSOiBDR0Zsb2F0ID0gc3RhdGUubG9ja2VkID8gNC41IDogNS41CiAgICAgICAgICAgICAgICBsZXQgZG90UmVjdCA9IENHUmVjdCh4OiBzeCAtIGRvdFIsIHk6IHN5IC0gZG90Uiwgd2lkdGg6IGRvdFIgKiAyLCBoZWlnaHQ6IGRvdFIgKiAyKQogICAgICAgICAgICAgICAgY3R4LmZpbGwoUGF0aChlbGxpcHNlSW46IGRvdFJlY3QpLCB3aXRoOiAuY29sb3Ioc3RhdGUubG9ja2VkID8gZW1lcmFsZCA6IGFtYmVyKSkKICAgICAgICAgICAgICAgIGN0eC5zdHJva2UoCiAgICAgICAgICAgICAgICAgICAgUGF0aChlbGxpcHNlSW46IENHUmVjdCh4OiBzeCAtIGRvdFIgLSA0LCB5OiBzeSAtIGRvdFIgLSA0LCB3aWR0aDogKGRvdFIgKyA0KSAqIDIsIGhlaWdodDogKGRvdFIgKyA0KSAqIDIpKSwKICAgICAgICAgICAgICAgICAgICB3aXRoOiAuY29sb3IoLndoaXRlLm9wYWNpdHkoMC43KSksIGxpbmVXaWR0aDogMQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIC5hbGxvd3NIaXRUZXN0aW5nKGZhbHNlKQogICAgfQp9Cg==
+import SwiftUI
+
+struct AROverlayView: View {
+    let state: CompositionState
+    let manualBox: SubjectBox?
+    let showGrid: Bool
+    let showAR: Bool
+    let showAngleGuide: Bool
+
+    var body: some View {
+        TimelineView(.animation(minimumInterval: 1.0 / 30.0)) { timeline in
+            let t = timeline.date.timeIntervalSinceReferenceDate
+            Canvas { ctx, size in
+                let w = size.width
+                let h = size.height
+
+                // 1. 三分构图网格
+                if showGrid {
+                    var grid = Path()
+                    grid.move(to: CGPoint(x: w / 3, y: 0))
+                    grid.addLine(to: CGPoint(x: w / 3, y: h))
+                    grid.move(to: CGPoint(x: w * 2 / 3, y: 0))
+                    grid.addLine(to: CGPoint(x: w * 2 / 3, y: h))
+                    grid.move(to: CGPoint(x: 0, y: h / 3))
+                    grid.addLine(to: CGPoint(x: w, y: h / 3))
+                    grid.move(to: CGPoint(x: 0, y: h * 2 / 3))
+                    grid.addLine(to: CGPoint(x: w, y: h * 2 / 3))
+                    ctx.stroke(grid, with: .color(.white.opacity(0.15)), lineWidth: 0.75)
+                }
+
+                let emerald = Color(red: 0.204, green: 0.827, blue: 0.600)
+                let cyan = Color(red: 0.30, green: 0.88, blue: 0.98)
+                let amber = Color(red: 0.984, green: 0.749, blue: 0.141)
+
+                // 2. 中央光轴小十字（拍摄中心）
+                let cx = w * 0.5
+                let cy = h * 0.5
+                var axis = Path()
+                axis.move(to: CGPoint(x: cx - 6, y: cy))
+                axis.addLine(to: CGPoint(x: cx - 2, y: cy))
+                axis.move(to: CGPoint(x: cx + 2, y: cy))
+                axis.addLine(to: CGPoint(x: cx + 6, y: cy))
+                axis.move(to: CGPoint(x: cx, y: cy - 6))
+                axis.addLine(to: CGPoint(x: cx, y: cy - 2))
+                axis.move(to: CGPoint(x: cx, y: cy + 2))
+                axis.addLine(to: CGPoint(x: cx, y: cy + 6))
+                ctx.stroke(axis, with: .color(.white.opacity(0.45)), lineWidth: 1.2)
+
+                // 3. 水平仪
+                if showAR {
+                    let halfLen = min(w, h) * 0.13
+                    var ticks = Path()
+                    ticks.move(to: CGPoint(x: cx - halfLen - 12, y: cy))
+                    ticks.addLine(to: CGPoint(x: cx - halfLen - 4, y: cy))
+                    ticks.move(to: CGPoint(x: cx + halfLen + 4, y: cy))
+                    ticks.addLine(to: CGPoint(x: cx + halfLen + 12, y: cy))
+                    ctx.stroke(ticks, with: .color(.white.opacity(0.28)), lineWidth: 1.3)
+
+                    var levelCtx = ctx
+                    levelCtx.translateBy(x: cx, y: cy)
+                    levelCtx.rotate(by: .degrees(state.tiltDeg))
+                    var bar = Path()
+                    bar.move(to: CGPoint(x: -halfLen, y: 0))
+                    bar.addLine(to: CGPoint(x: halfLen, y: 0))
+                    levelCtx.stroke(
+                        bar,
+                        with: .color(state.levelOk ? emerald : .white.opacity(0.72)),
+                        lineWidth: state.levelOk ? 2.0 : 1.4
+                    )
+                }
+
+                // 4. 手动主体黄色四角框
+                if let box = manualBox {
+                    let bw = box.w * w
+                    let bh = box.h * h
+                    let bx = box.cx * w - bw * 0.5
+                    let by = box.cy * h - bh * 0.5
+                    let corner = min(26, max(14, min(bw, bh) * 0.22))
+
+                    var corners = Path()
+                    // 左上
+                    corners.move(to: CGPoint(x: bx, y: by + corner))
+                    corners.addLine(to: CGPoint(x: bx, y: by))
+                    corners.addLine(to: CGPoint(x: bx + corner, y: by))
+                    // 右上
+                    corners.move(to: CGPoint(x: bx + bw - corner, y: by))
+                    corners.addLine(to: CGPoint(x: bx + bw, y: by))
+                    corners.addLine(to: CGPoint(x: bx + bw, y: by + corner))
+                    // 左下
+                    corners.move(to: CGPoint(x: bx, y: by + bh - corner))
+                    corners.addLine(to: CGPoint(x: bx, y: by + bh))
+                    corners.addLine(to: CGPoint(x: bx + corner, y: by + bh))
+                    // 右下
+                    corners.move(to: CGPoint(x: bx + bw - corner, y: by + bh))
+                    corners.addLine(to: CGPoint(x: bx + bw, y: by + bh))
+                    corners.addLine(to: CGPoint(x: bx + bw, y: by + bh - corner))
+                    ctx.stroke(corners, with: .color(amber), lineWidth: 3.0)
+
+                    // 主体中心点 + 引导线到下方胶囊
+                    let dotRect = CGRect(x: box.cx * w - 4, y: box.cy * h - 4, width: 8, height: 8)
+                    ctx.fill(Path(ellipseIn: dotRect), with: .color(amber))
+                    let labelY = min(h - 20, by + bh + 10)
+                    var stem = Path()
+                    stem.move(to: CGPoint(x: box.cx * w, y: box.cy * h + 5))
+                    stem.addLine(to: CGPoint(x: box.cx * w, y: labelY))
+                    ctx.stroke(stem, with: .color(amber.opacity(0.85)), lineWidth: 1.2)
+                    ctx.fill(Path(ellipseIn: CGRect(x: box.cx * w - 2.5, y: labelY - 2.5, width: 5, height: 5)), with: .color(amber))
+
+                    let attrs: [NSAttributedString.Key: Any] = [
+                        .font: UIFont.systemFont(ofSize: 12, weight: .semibold),
+                        .foregroundColor: UIColor.black
+                    ]
+                    let label = NSAttributedString(string: "拍照主体 · 拖动缩放", attributes: attrs)
+                    let textSize = label.size()
+                    let pillW = textSize.width + 20
+                    let pillH = textSize.height + 12
+                    var pillX = box.cx * w - pillW * 0.5
+                    pillX = min(w - pillW - 8, max(8, pillX))
+                    let pillY = min(h - pillH - 8, labelY + 4)
+                    let pillRect = CGRect(x: pillX, y: pillY, width: pillW, height: pillH)
+                    ctx.fill(Path(roundedRect: pillRect, cornerRadius: pillH * 0.5), with: .color(amber))
+                    ctx.draw(label, at: CGPoint(x: pillX + 10, y: pillY + 6))
+                }
+
+                guard showAR, state.mode != .free else { return }
+
+                let tx = state.target.x * w
+                let ty = state.target.y * h
+                let sx = state.subject.x * w
+                let sy = state.subject.y * h
+
+                // 5. 角度引导：彩色目标圆环 + 准星 + 指向箭头
+                let dist = hypot(tx - sx, ty - sy)
+                let pulse = sin(t * 4.5) * 2.0
+                let radius: CGFloat = state.locked ? (26 + pulse * 0.5) : 24
+
+                if state.locked {
+                    let haloR = radius + 7
+                    ctx.stroke(
+                        Path(ellipseIn: CGRect(x: tx - haloR, y: ty - haloR, width: haloR * 2, height: haloR * 2)),
+                        with: .color(emerald.opacity(0.30)), lineWidth: 3
+                    )
+                }
+
+                let ringColor = state.locked ? emerald : (showAngleGuide ? cyan : .white.opacity(0.86))
+                ctx.stroke(
+                    Path(ellipseIn: CGRect(x: tx - radius, y: ty - radius, width: radius * 2, height: radius * 2)),
+                    with: .color(ringColor), lineWidth: state.locked ? 2.8 : 2.2
+                )
+
+                var cross = Path()
+                let tick: CGFloat = 6
+                cross.move(to: CGPoint(x: tx - radius - tick, y: ty))
+                cross.addLine(to: CGPoint(x: tx - radius + 2, y: ty))
+                cross.move(to: CGPoint(x: tx + radius - 2, y: ty))
+                cross.addLine(to: CGPoint(x: tx + radius + tick, y: ty))
+                cross.move(to: CGPoint(x: tx, y: ty - radius - tick))
+                cross.addLine(to: CGPoint(x: tx, y: ty - radius + 2))
+                cross.move(to: CGPoint(x: tx, y: ty + radius - 2))
+                cross.addLine(to: CGPoint(x: tx, y: ty + radius + tick))
+                ctx.stroke(cross, with: .color(ringColor.opacity(0.9)), lineWidth: 1.5)
+
+                if !state.locked && dist > 14 {
+                    var guide = Path()
+                    guide.move(to: CGPoint(x: sx, y: sy))
+                    guide.addLine(to: CGPoint(x: tx, y: ty))
+                    ctx.stroke(
+                        guide,
+                        with: .color(.white.opacity(0.62)),
+                        style: StrokeStyle(lineWidth: 1.5, dash: [4, 5])
+                    )
+
+                    // 方向箭头（从准星指向圆环）
+                    let ux = (tx - sx) / dist
+                    let uy = (ty - sy) / dist
+                    let headLen: CGFloat = 10
+                    let wing: CGFloat = 5
+                    let ax = tx - ux * (radius + 3)
+                    let ay = ty - uy * (radius + 3)
+                    var arrow = Path()
+                    arrow.move(to: CGPoint(x: ax - ux * headLen - uy * wing, y: ay - uy * headLen + ux * wing))
+                    arrow.addLine(to: CGPoint(x: ax, y: ay))
+                    arrow.addLine(to: CGPoint(x: ax - ux * headLen + uy * wing, y: ay - uy * headLen - ux * wing))
+                    ctx.stroke(arrow, with: .color(cyan), lineWidth: 2)
+                }
+
+                // 主体准星
+                let dotR: CGFloat = state.locked ? 4.5 : 5.5
+                let dotRect = CGRect(x: sx - dotR, y: sy - dotR, width: dotR * 2, height: dotR * 2)
+                ctx.fill(Path(ellipseIn: dotRect), with: .color(state.locked ? emerald : amber))
+                ctx.stroke(
+                    Path(ellipseIn: CGRect(x: sx - dotR - 4, y: sy - dotR - 4, width: (dotR + 4) * 2, height: (dotR + 4) * 2)),
+                    with: .color(.white.opacity(0.7)), lineWidth: 1
+                )
+            }
+        }
+        .allowsHitTesting(false)
+    }
+}

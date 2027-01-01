@@ -1,1 +1,214 @@
-aW1wb3J0IENvcmVJbWFnZQppbXBvcnQgRm91bmRhdGlvbgoKLy8vIOaLjeWujOa7pOmVnOaOqOiNkO+8muS+neaNruaIkOeJh+ecn+WunuWDj+e0oOe7n+iuoSArIOaehOWbvuWcuuaZryArIOiJsuW9qeS6kuihpeWFs+ezu+aOkuW6jwpwdWJsaWMgZW51bSBGaWx0ZXJSZWNvbW1lbmRlciB7CiAgICBwcml2YXRlIHN0YXRpYyBsZXQgc2NlbmVXZWlnaHRzOiBbU2NlbmVLaW5kOiBbU3RyaW5nOiBEb3VibGVdXSA9IFsKICAgICAgICAucG9ydHJhaXQ6IFsiZG9rYV9wb3J0cmFpdCI6IDI2LCAia29kYWtfcG9ydHJhIjogMTgsICJhZ2ZhX3Zpc3RhIjogOSwgImZ1amlfY2hyb21lIjogNF0sCiAgICAgICAgLmxhbmRzY2FwZTogWyJhZ2ZhX3Zpc3RhIjogMjQsICJmdWppX2Nocm9tZSI6IDIwLCAia29kYWtfZ29sZCI6IDEyLCAia29kYWtfcG9ydHJhIjogNV0sCiAgICAgICAgLmZvb2Q6IFsia29kYWtfZ29sZCI6IDI2LCAia29kYWtfcG9ydHJhIjogMTcsICJhZ2ZhX3Zpc3RhIjogOF0sCiAgICAgICAgLnN0cmVldDogWyJmdWppX25lZyI6IDI0LCAiaWxmb3JkX2hwNSI6IDE2LCAiZnVqaV9jaHJvbWUiOiAxMiwgImNpbmVzdGlsbF84MDB0IjogN10sCiAgICAgICAgLm5pZ2h0OiBbImNpbmVzdGlsbF84MDB0IjogMzAsICJmdWppX25lZyI6IDksICJpbGZvcmRfaHA1IjogOF0sCiAgICAgICAgLnN0aWxsOiBbImtvZGFrX3BvcnRyYSI6IDE2LCAiZnVqaV9jaHJvbWUiOiAxNiwgImFnZmFfdmlzdGEiOiAxMiwgImtvZGFrX2dvbGQiOiA4XQogICAgXQoKICAgIC8vLyDlj5bmma/pmLbmrrXlrp7ml7bmjqjojZDvvIjlhbzlrrnljp/mnInmoLjlv4PmtYvor5XvvIkKICAgIHB1YmxpYyBzdGF0aWMgZnVuYyBwaWNrTGl2ZUZpbHRlcigKICAgICAgICBzY2VuZTogU2NlbmVLaW5kLAogICAgICAgIHN0YXRzOiBQaG90b1N0YXRzLAogICAgICAgIHBob3RvZ3JhcGhlcklkOiBTdHJpbmcsCiAgICAgICAgbWVhbkx1bWluYW5jZTogRG91YmxlLAogICAgICAgIG1lYW5XYXJtdGg6IERvdWJsZQogICAgKSAtPiBTdHJpbmcgewogICAgICAgIGxldCBsID0gc3RhdHMubWVhbkwgPiAwID8gc3RhdHMubWVhbkwgOiBtZWFuTHVtaW5hbmNlCiAgICAgICAgbGV0IHcgPSBhYnMoc3RhdHMubWVhbldhcm0pID4gMC4wMDEgPyBzdGF0cy5tZWFuV2FybSA6IG1lYW5XYXJtdGgKICAgICAgICBzd2l0Y2ggc2NlbmUgewogICAgICAgIGNhc2UgLm5pZ2h0OgogICAgICAgICAgICByZXR1cm4gImNpbmVzdGlsbF84MDB0IgogICAgICAgIGNhc2UgLnBvcnRyYWl0OgogICAgICAgICAgICByZXR1cm4gcGhvdG9ncmFwaGVySWQgPT0gInJvbXkiID8gImRva2FfcG9ydHJhaXQiIDogImtvZGFrX3BvcnRyYSIKICAgICAgICBjYXNlIC5mb29kOgogICAgICAgICAgICByZXR1cm4gImtvZGFrX2dvbGQiCiAgICAgICAgY2FzZSAubGFuZHNjYXBlOgogICAgICAgICAgICByZXR1cm4gdyA+IDAuMDggPyAia29kYWtfZ29sZCIgOiAiYWdmYV92aXN0YSIKICAgICAgICBjYXNlIC5zdHJlZXQ6CiAgICAgICAgICAgIHJldHVybiBwaG90b2dyYXBoZXJJZCA9PSAia29qaSIgPyAiZnVqaV9uZWciIDogImZ1amlfY2hyb21lIgogICAgICAgIGNhc2UgLnN0aWxsOgogICAgICAgICAgICByZXR1cm4gbCA8IDAuMTggPyAiY2luZXN0aWxsXzgwMHQiIDogImtvZGFrX3BvcnRyYSIKICAgICAgICB9CiAgICB9CgogICAgLy8vIOWfuuS6juaIkOeJh+e7n+iuoee7meWHuiBUb3AgMyDmjqjojZDmu6TplZzkuI7mjqjojZDnkIbnlLEKICAgIHB1YmxpYyBzdGF0aWMgZnVuYyByZWNvbW1lbmQoCiAgICAgICAgc3RhdHM6IFBob3RvU3RhdHMsCiAgICAgICAgc2NlbmU6IFNjZW5lS2luZCwKICAgICAgICBtb2RlOiBDb21wb3NpdGlvbk1vZGUsCiAgICAgICAgcGhvdG9ncmFwaGVySWQ6IFN0cmluZwogICAgKSAtPiBbRmlsdGVyUmVjb21tZW5kYXRpb25dIHsKICAgICAgICBsZXQgbCA9IHN0YXRzLm1lYW5MCiAgICAgICAgbGV0IHdhcm0gPSBzdGF0cy5tZWFuV2FybQogICAgICAgIGxldCBjb250cmFzdCA9IHN0YXRzLmNvbnRyYXN0CgogICAgICAgIHZhciBzY29yZWQ6IFsocHJlc2V0OiBGaWxtUHJlc2V0LCBzY29yZTogRG91YmxlLCByZWFzb246IFN0cmluZyldID0gW10KCiAgICAgICAgZm9yIHByZXNldCBpbiBGaWxtUHJlc2V0LmFsbCB7CiAgICAgICAgICAgIGxldCBwID0gcHJlc2V0LnBhcmFtcwogICAgICAgICAgICB2YXIgcyA9IDQ4LjAKICAgICAgICAgICAgdmFyIHJlYXNvbiA9IHByZXNldC50YWcKCiAgICAgICAgICAgIC8vIDEuIOWcuuaZr+WFiOmqjAogICAgICAgICAgICBpZiBsZXQgdyA9IHNjZW5lV2VpZ2h0c1tzY2VuZV1bcHJlc2V0LmlkXSB7CiAgICAgICAgICAgICAgICBzICs9IHcKICAgICAgICAgICAgICAgIGlmIHcgPj0gMTYgewogICAgICAgICAgICAgICAgICAgIHN3aXRjaCBwcmVzZXQuaWQgewogICAgICAgICAgICAgICAgICAgIGNhc2UgImRva2FfcG9ydHJhaXQiOiByZWFzb24gPSAi5Lq65YOP6IKk6Imy6YCa6YCP77yM5L+d55WZ5p+U5ZKM5YWJ5pmVIgogICAgICAgICAgICAgICAgICAgIGNhc2UgImtvZGFrX3BvcnRyYSI6IHJlYXNvbiA9ICLmmpbosIPkurrlg4/kuI7og7bniYfpopfnspLmm7TogJDnnIsiCiAgICAgICAgICAgICAgICAgICAgY2FzZSAiYWdmYV92aXN0YSI6IHJlYXNvbiA9ICLlpKnnqbrkuI7ov5zmma/muIXpgI/vvIzpnZLnu7/lsYLmrKHmm7TliIbmmI4iCiAgICAgICAgICAgICAgICAgICAgY2FzZSAiZnVqaV9jaHJvbWUiOiByZWFzb24gPSAi6auY5Y+N5beu5q2j54mH77yM6aOO5pmv5bGC5qyh5pu056uL5L2TIgogICAgICAgICAgICAgICAgICAgIGNhc2UgImtvZGFrX2dvbGQiOiByZWFzb24gPSAi5pqW6YeR6auY5YWJ77yM6aOf54mp5LiO6JC95pel5pu05pyJ5rCb5Zu0IgogICAgICAgICAgICAgICAgICAgIGNhc2UgImNpbmVzdGlsbF84MDB0IjogcmVhc29uID0gIuaal+WFieWGt+iwg+WFieaZle+8jOWknOaZr+eUteW9seaEnyIKICAgICAgICAgICAgICAgICAgICBjYXNlICJmdWppX25lZyI6IHJlYXNvbiA9ICLooZflpLTotJ/niYfvvIzpq5jlj43lt67pnZLnuqLlsYLmrKEiCiAgICAgICAgICAgICAgICAgICAgY2FzZSAiaWxmb3JkX2hwNSI6IHJlYXNvbiA9ICLpu5Hnmb3pk7bnm5DvvIzlvLrljJbnur/mnaHkuI7nuqrlrp7mhJ8iCiAgICAgICAgICAgICAgICAgICAgZGVmYXVsdDogcmVhc29uID0gcHJlc2V0LnRhZwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgLy8gMi4g5omL5Yqo5p6E5Zu+5qih5byP5Yqg5p2DCiAgICAgICAgICAgIGlmIG1vZGUgPT0gLnBvcnRyYWl0ICYmIChwcmVzZXQuaWQgPT0gImRva2FfcG9ydHJhaXQiIHx8IHByZXNldC5pZCA9PSAia29kYWtfcG9ydHJhIikgeyBzICs9IDYgfQogICAgICAgICAgICBpZiBtb2RlID09IC5sYW5kc2NhcGUgJiYgKHByZXNldC5pZCA9PSAiYWdmYV92aXN0YSIgfHwgcHJlc2V0LmlkID09ICJmdWppX2Nocm9tZSIpIHsgcyArPSA2IH0KCiAgICAgICAgICAgIC8vIDMuIOabneWFieS6kuihpQogICAgICAgICAgICBsZXQgaWRlYWxFViA9ICgwLjQ4IC0gbCkgKiAwLjU1CiAgICAgICAgICAgIGlmIGlkZWFsRVYgKiBwLmV4cG9zdXJlID4gMC4wMSB7CiAgICAgICAgICAgICAgICBzICs9IG1pbigxMiwgYWJzKGlkZWFsRVYgLSBwLmV4cG9zdXJlKSAqIC0xNCArIDEwKQogICAgICAgICAgICAgICAgaWYgcC5leHBvc3VyZSA+IDAuMTAgJiYgbCA8IDAuMzggJiYgcmVhc29uID09IHByZXNldC50YWcgewogICAgICAgICAgICAgICAgICAgIHJlYXNvbiA9ICLnlLvpnaLlgY/mmpfvvIzmj5Dkuq7mm53lhYnkv53nlZnmmpfpg6giCiAgICAgICAgICAgICAgICB9IGVsc2UgaWYgcC5leHBvc3VyZSA8IC0wLjAyICYmIGwgPiAwLjYyICYmIHJlYXNvbiA9PSBwcmVzZXQudGFnIHsKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSAi6auY5YWJ5YGP5by677yM5Y6L5L2O5pud5YWJ5pu056izIgogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CgogICAgICAgICAgICAvLyA0LiDoibLmuKnkupLooaXvvIjmmpbnlLvpnaLphY3lhrfniYfvvIzlhrfnlLvpnaLphY3mmpbniYfvvIkKICAgICAgICAgICAgaWYgd2FybSAqIHAud2FybXRoIDwgLTAuMDA0IHsKICAgICAgICAgICAgICAgIHMgKz0gbWluKDksIGFicyh3YXJtKSAqIDI4ICsgMykKICAgICAgICAgICAgICAgIGlmIHJlYXNvbiA9PSBwcmVzZXQudGFnIHsKICAgICAgICAgICAgICAgICAgICByZWFzb24gPSB3YXJtID4gMCA/ICLmmpblhYnlgY/pu4TvvIzlhrfosIPkuK3lkozmm7TlubLlh4AiIDogIuWGt+WFieWBj+iTne+8jOaaluiwg+ihpeWbnumAmumAj+aEnyIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSBlbHNlIGlmIHdhcm0gKiBwLndhcm10aCA+IDAuMDEgewogICAgICAgICAgICAgICAgcyAtPSAzCiAgICAgICAgICAgIH0KCiAgICAgICAgICAgIC8vIDUuIOWvueavlOW6puS4jumlseWSjOW6puWMuemFjQogICAgICAgICAgICBpZiBjb250cmFzdCA+IDAuMjIgJiYgcC5jb250cmFzdCA+PSAxLjEyIHsgcyArPSA1IH0KICAgICAgICAgICAgaWYgY29udHJhc3QgPCAwLjE0ICYmIHAuY29udHJhc3QgPD0gMS4wNiB7IHMgKz0gNCB9CgogICAgICAgICAgICAvLyA2LiDlg4/ntKDor63kuYnnibnlvoEKICAgICAgICAgICAgaWYgc3RhdHMuc2tpblJhdGlvID4gMC4xNiAmJiAocHJlc2V0LmlkID09ICJkb2thX3BvcnRyYWl0IiB8fCBwcmVzZXQuaWQgPT0gImtvZGFrX3BvcnRyYSIpIHsKICAgICAgICAgICAgICAgIHMgKz0gNwogICAgICAgICAgICAgICAgaWYgcHJlc2V0LmlkID09ICJkb2thX3BvcnRyYWl0IiB7IHJlYXNvbiA9ICLmo4DmtYvliLDogqToibLljLrln5/vvIzmn5TljJbpq5jlhYnmm7TmmL7msJToibIiIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBzdGF0cy5ncmVlblJhdGlvID4gMC4yNCAmJiAocHJlc2V0LmlkID09ICJhZ2ZhX3Zpc3RhIiB8fCBwcmVzZXQuaWQgPT0gImZ1amlfY2hyb21lIikgewogICAgICAgICAgICAgICAgcyArPSA2CiAgICAgICAgICAgICAgICBpZiBwcmVzZXQuaWQgPT0gImFnZmFfdmlzdGEiIHsgcmVhc29uID0gIuakjeiiq+S4jui/nOaZr+WNoOavlOmrmO+8jOmAmumAj+mdkue7v+abtOWHuueJhyIgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHN0YXRzLmJsdWVSYXRpbyA+IDAuMjQgJiYgKHByZXNldC5pZCA9PSAiY2luZXN0aWxsXzgwMHQiIHx8IHByZXNldC5pZCA9PSAiZnVqaV9jaHJvbWUiKSB7CiAgICAgICAgICAgICAgICBzICs9IDUKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBzdGF0cy51cHBlclNreVJhdGlvID4gMC4yOCAmJiAocHJlc2V0LmlkID09ICJhZ2ZhX3Zpc3RhIiB8fCBwcmVzZXQuaWQgPT0gImZ1amlfY2hyb21lIikgewogICAgICAgICAgICAgICAgcyArPSA2CiAgICAgICAgICAgICAgICByZWFzb24gPSAi5aSp56m65Y2g5q+U6auY77yM5q2j54mH6Imy5b2p5pu06YCa6YCPIgogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIGwgPCAwLjIwICYmIHByZXNldC5pZCA9PSAiY2luZXN0aWxsXzgwMHQiIHsKICAgICAgICAgICAgICAgIHMgKz0gMTAKICAgICAgICAgICAgICAgIHJlYXNvbiA9ICLkvY7nhafluqblnLrmma/vvIw4MDBUIOWGt+iwg+WFieaZleacgOWvueWRsyIKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBzY2VuZSA9PSAuc3RyZWV0ICYmIGNvbnRyYXN0ID4gMC4yMCAmJiBwcmVzZXQuaWQgPT0gImlsZm9yZF9ocDUiIHsKICAgICAgICAgICAgICAgIHMgKz0gNwogICAgICAgICAgICAgICAgcmVhc29uID0gIuaYjuaal+WPjeW3ruW8uu+8jOm7keeZvemTtuebkOabtOacieaVheS6i+aEnyIKICAgICAgICAgICAgfQogICAgICAgICAgICAvLyDmkYTlvbHluIjlgY/lpb3lsI/luYXliqDmnYMKICAgICAgICAgICAgaWYgQUlQaG90b2dyYXBoZXIuYnlJZChwaG90b2dyYXBoZXJJZCkuZGVmYXVsdEZpbHRlcklkID09IHByZXNldC5pZCB7IHMgKz0gMyB9CgogICAgICAgICAgICBzY29yZWQuYXBwZW5kKChwcmVzZXQsIHMsIHJlYXNvbikpCiAgICAgICAgfQoKICAgICAgICByZXR1cm4gc2NvcmVkCiAgICAgICAgICAgIC5zb3J0ZWQgeyAkMC5zY29yZSA+ICQxLnNjb3JlIH0KICAgICAgICAgICAgLnByZWZpeCgzKQogICAgICAgICAgICAubWFwIHsgRmlsdGVyUmVjb21tZW5kYXRpb24oaWQ6ICQwLnByZXNldC5pZCwgbmFtZTogJDAucHJlc2V0Lm5hbWUsIHJlYXNvbjogJDAucmVhc29uLCBzY29yZTogJDAuc2NvcmUpIH0KICAgIH0KCiAgICAvLy8g5LuOIENJSW1hZ2Ug5b+r6YCf57uf6K6h6Imy5b2p54m55b6B77yINjTDlzY0IOmHh+agt++8jFVJIOmhtumDqOWOn+eCue+8iQogICAgcHVibGljIHN0YXRpYyBmdW5jIGNvbXB1dGVTdGF0cyhmcm9tIGltYWdlOiBDSUltYWdlLCBjb250ZXh0OiBDSUNvbnRleHQpIC0+IFBob3RvU3RhdHMgewogICAgICAgIGxldCB3ID0gNjQKICAgICAgICBsZXQgaCA9IDY0CiAgICAgICAgdmFyIGV4dGVudCA9IGltYWdlLmV4dGVudAogICAgICAgIGd1YXJkIGV4dGVudC53aWR0aCA+IDAsIGV4dGVudC5oZWlnaHQgPiAwIGVsc2UgeyByZXR1cm4gUGhvdG9TdGF0cygpIH0KCiAgICAgICAgbGV0IHRpbnkgPSBpbWFnZQogICAgICAgICAgICAudHJhbnNmb3JtZWQoYnk6IENHQWZmaW5lVHJhbnNmb3JtKHRyYW5zbGF0aW9uWDogLWV4dGVudC5vcmlnaW4ueCwgeTogLWV4dGVudC5vcmlnaW4ueSkpCiAgICAgICAgICAgIC50cmFuc2Zvcm1lZChieTogQ0dBZmZpbmVUcmFuc2Zvcm0oc2NhbGVYOiBDR0Zsb2F0KHcpIC8gZXh0ZW50LndpZHRoLCB5OiBDR0Zsb2F0KGgpIC8gZXh0ZW50LmhlaWdodCkpCiAgICAgICAgICAgIC50cmFuc2Zvcm1lZChieTogQ0dBZmZpbmVUcmFuc2Zvcm0oc2NhbGVYOiAxLCB5OiAtMSkudHJhbnNsYXRlZEJ5KHg6IDAsIHk6IENHRmxvYXQoaCkpKQogICAgICAgIGV4dGVudCA9IHRpbnkuZXh0ZW50CgogICAgICAgIHZhciBwaXhlbHMgPSBbVUludDhdKHJlcGVhdGluZzogMCwgY291bnQ6IHcgKiBoICogNCkKICAgICAgICBjb250ZXh0LnJlbmRlcigKICAgICAgICAgICAgdGlueSwKICAgICAgICAgICAgdG9CaXRtYXA6ICZwaXhlbHMsCiAgICAgICAgICAgIHJvd0J5dGVzOiB3ICogNCwKICAgICAgICAgICAgYm91bmRzOiBDR1JlY3QoeDogMCwgeTogMCwgd2lkdGg6IHcsIGhlaWdodDogaCksCiAgICAgICAgICAgIGZvcm1hdDogLlJHQkE4LAogICAgICAgICAgICBjb2xvclNwYWNlOiBDR0NvbG9yU3BhY2VDcmVhdGVEZXZpY2VSR0IoKQogICAgICAgICkKCiAgICAgICAgdmFyIHN1bUwgPSAwLjAKICAgICAgICB2YXIgc3VtTDIgPSAwLjAKICAgICAgICB2YXIgc3VtV2FybSA9IDAuMAogICAgICAgIHZhciBza3kgPSAwCiAgICAgICAgdmFyIGJyaWdodFVwcGVyID0gMAogICAgICAgIHZhciBza2luID0gMAogICAgICAgIHZhciBncmVlbiA9IDAKICAgICAgICB2YXIgYmx1ZSA9IDAKICAgICAgICBsZXQgdXBwZXJSb3dzID0gSW50KERvdWJsZShoKSAqIDAuNCkKICAgICAgICBsZXQgdG90YWwgPSB3ICogaAoKICAgICAgICBmb3IgeSBpbiAwLi48aCB7CiAgICAgICAgICAgIGZvciB4IGluIDAuLjx3IHsKICAgICAgICAgICAgICAgIGxldCBwID0gKHkgKiB3ICsgeCkgKiA0CiAgICAgICAgICAgICAgICBsZXQgciA9IERvdWJsZShwaXhlbHNbcF0pIC8gMjU1LjAKICAgICAgICAgICAgICAgIGxldCBnID0gRG91YmxlKHBpeGVsc1twICsgMV0pIC8gMjU1LjAKICAgICAgICAgICAgICAgIGxldCBiID0gRG91YmxlKHBpeGVsc1twICsgMl0pIC8gMjU1LjAKICAgICAgICAgICAgICAgIGxldCBsID0gMC4yOTkgKiByICsgMC41ODcgKiBnICsgMC4xMTQgKiBiCiAgICAgICAgICAgICAgICBzdW1MICs9IGwKICAgICAgICAgICAgICAgIHN1bUwyICs9IGwgKiBsCiAgICAgICAgICAgICAgICBzdW1XYXJtICs9IChyIC0gYikKICAgICAgICAgICAgICAgIGxldCBteCA9IG1heChyLCBnLCBiKQogICAgICAgICAgICAgICAgbGV0IG1uID0gbWluKHIsIGcsIGIpCiAgICAgICAgICAgICAgICBsZXQgc2F0ID0gbXggPiAwID8gKG14IC0gbW4pIC8gbXggOiAwCiAgICAgICAgICAgICAgICBpZiB5IDwgdXBwZXJSb3dzIHsKICAgICAgICAgICAgICAgICAgICBpZiBiID4gciArIDAuMDYgJiYgYiA+IDAuMzAgJiYgbCA+IDAuMzIgeyBza3kgKz0gMSB9CiAgICAgICAgICAgICAgICAgICAgaWYgbCA+IDAuNzIgeyBicmlnaHRVcHBlciArPSAxIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmIHIgPiAwLjM0ICYmIGcgPiAwLjIwICYmIGIgPiAwLjEyICYmIHIgPiBnICYmIHIgPiBiICYmIChyIC0gYikgPiAwLjA1ICYmIHNhdCA+IDAuMTAgJiYgc2F0IDwgMC41OCB7CiAgICAgICAgICAgICAgICAgICAgc2tpbiArPSAxCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiBnID4gciArIDAuMDQgJiYgZyA+IGIgKyAwLjAyICYmIGcgPiAwLjIwIHsgZ3JlZW4gKz0gMSB9CiAgICAgICAgICAgICAgICBpZiBiID4gciArIDAuMDYgJiYgYiA+IGcgKyAwLjAyICYmIGIgPiAwLjI0IHsgYmx1ZSArPSAxIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBsZXQgbWVhbkwgPSBzdW1MIC8gRG91YmxlKHRvdGFsKQogICAgICAgIGxldCB2YXJpYW5jZSA9IG1heCgwLCBzdW1MMiAvIERvdWJsZSh0b3RhbCkgLSBtZWFuTCAqIG1lYW5MKQoKICAgICAgICB2YXIgc3RhdHMgPSBQaG90b1N0YXRzKCkKICAgICAgICBzdGF0cy5tZWFuTCA9IG1lYW5MCiAgICAgICAgc3RhdHMuY29udHJhc3QgPSBzcXJ0KHZhcmlhbmNlKQogICAgICAgIHN0YXRzLm1lYW5XYXJtID0gc3VtV2FybSAvIERvdWJsZSh0b3RhbCkKICAgICAgICBzdGF0cy51cHBlclNreVJhdGlvID0gRG91YmxlKHNreSkgLyBEb3VibGUobWF4KDEsIHVwcGVyUm93cyAqIHcpKQogICAgICAgIHN0YXRzLnVwcGVyQnJpZ2h0UmF0aW8gPSBEb3VibGUoYnJpZ2h0VXBwZXIpIC8gRG91YmxlKG1heCgxLCB1cHBlclJvd3MgKiB3KSkKICAgICAgICBzdGF0cy5za2luUmF0aW8gPSBEb3VibGUoc2tpbikgLyBEb3VibGUodG90YWwpCiAgICAgICAgc3RhdHMuZ3JlZW5SYXRpbyA9IERvdWJsZShncmVlbikgLyBEb3VibGUodG90YWwpCiAgICAgICAgc3RhdHMuYmx1ZVJhdGlvID0gRG91YmxlKGJsdWUpIC8gRG91YmxlKHRvdGFsKQogICAgICAgIHJldHVybiBzdGF0cwogICAgfQp9Cg==
+import CoreImage
+import Foundation
+
+/// 拍完滤镜推荐：依据成片真实像素统计 + 构图场景 + 色彩互补关系排序
+public enum FilterRecommender {
+    private static let sceneWeights: [SceneKind: [String: Double]] = [
+        .portrait: ["doka_portrait": 26, "kodak_portra": 18, "agfa_vista": 9, "fuji_chrome": 4],
+        .landscape: ["agfa_vista": 24, "fuji_chrome": 20, "kodak_gold": 12, "kodak_portra": 5],
+        .food: ["kodak_gold": 26, "kodak_portra": 17, "agfa_vista": 8],
+        .street: ["fuji_neg": 24, "ilford_hp5": 16, "fuji_chrome": 12, "cinestill_800t": 7],
+        .night: ["cinestill_800t": 30, "fuji_neg": 9, "ilford_hp5": 8],
+        .still: ["kodak_portra": 16, "fuji_chrome": 16, "agfa_vista": 12, "kodak_gold": 8]
+    ]
+
+    /// 取景阶段实时推荐（兼容原有核心测试）
+    public static func pickLiveFilter(
+        scene: SceneKind,
+        stats: PhotoStats,
+        photographerId: String,
+        meanLuminance: Double,
+        meanWarmth: Double
+    ) -> String {
+        let l = stats.meanL > 0 ? stats.meanL : meanLuminance
+        let w = abs(stats.meanWarm) > 0.001 ? stats.meanWarm : meanWarmth
+        switch scene {
+        case .night:
+            return "cinestill_800t"
+        case .portrait:
+            return photographerId == "romy" ? "doka_portrait" : "kodak_portra"
+        case .food:
+            return "kodak_gold"
+        case .landscape:
+            return w > 0.08 ? "kodak_gold" : "agfa_vista"
+        case .street:
+            return photographerId == "koji" ? "fuji_neg" : "fuji_chrome"
+        case .still:
+            return l < 0.18 ? "cinestill_800t" : "kodak_portra"
+        }
+    }
+
+    /// 基于成片统计给出 Top 3 推荐滤镜与推荐理由
+    public static func recommend(
+        stats: PhotoStats,
+        scene: SceneKind,
+        mode: CompositionMode,
+        photographerId: String
+    ) -> [FilterRecommendation] {
+        let l = stats.meanL
+        let warm = stats.meanWarm
+        let contrast = stats.contrast
+
+        var scored: [(preset: FilmPreset, score: Double, reason: String)] = []
+
+        for preset in FilmPreset.all {
+            let p = preset.params
+            var s = 48.0
+            var reason = preset.tag
+
+            // 1. 场景先验
+            if let w = sceneWeights[scene][preset.id] {
+                s += w
+                if w >= 16 {
+                    switch preset.id {
+                    case "doka_portrait": reason = "人像肤色通透，保留柔和光晕"
+                    case "kodak_portra": reason = "暖调人像与胶片颗粒更耐看"
+                    case "agfa_vista": reason = "天空与远景清透，青绿层次更分明"
+                    case "fuji_chrome": reason = "高反差正片，风景层次更立体"
+                    case "kodak_gold": reason = "暖金高光，食物与落日更有氛围"
+                    case "cinestill_800t": reason = "暗光冷调光晕，夜景电影感"
+                    case "fuji_neg": reason = "街头负片，高反差青红层次"
+                    case "ilford_hp5": reason = "黑白银盐，强化线条与纪实感"
+                    default: reason = preset.tag
+                    }
+                }
+            }
+
+            // 2. 手动构图模式加权
+            if mode == .portrait && (preset.id == "doka_portrait" || preset.id == "kodak_portra") { s += 6 }
+            if mode == .landscape && (preset.id == "agfa_vista" || preset.id == "fuji_chrome") { s += 6 }
+
+            // 3. 曝光互补
+            let idealEV = (0.48 - l) * 0.55
+            if idealEV * p.exposure > 0.01 {
+                s += min(12, abs(idealEV - p.exposure) * -14 + 10)
+                if p.exposure > 0.10 && l < 0.38 && reason == preset.tag {
+                    reason = "画面偏暗，提亮曝光保留暗部"
+                } else if p.exposure < -0.02 && l > 0.62 && reason == preset.tag {
+                    reason = "高光偏强，压低曝光更稳"
+                }
+            }
+
+            // 4. 色温互补（暖画面配冷片，冷画面配暖片）
+            if warm * p.warmth < -0.004 {
+                s += min(9, abs(warm) * 28 + 3)
+                if reason == preset.tag {
+                    reason = warm > 0 ? "暖光偏黄，冷调中和更干净" : "冷光偏蓝，暖调补回通透感"
+                }
+            } else if warm * p.warmth > 0.01 {
+                s -= 3
+            }
+
+            // 5. 对比度与饱和度匹配
+            if contrast > 0.22 && p.contrast >= 1.12 { s += 5 }
+            if contrast < 0.14 && p.contrast <= 1.06 { s += 4 }
+
+            // 6. 像素语义特征
+            if stats.skinRatio > 0.16 && (preset.id == "doka_portrait" || preset.id == "kodak_portra") {
+                s += 7
+                if preset.id == "doka_portrait" { reason = "检测到肤色区域，柔化高光更显气色" }
+            }
+            if stats.greenRatio > 0.24 && (preset.id == "agfa_vista" || preset.id == "fuji_chrome") {
+                s += 6
+                if preset.id == "agfa_vista" { reason = "植被与远景占比高，通透青绿更出片" }
+            }
+            if stats.blueRatio > 0.24 && (preset.id == "cinestill_800t" || preset.id == "fuji_chrome") {
+                s += 5
+            }
+            if stats.upperSkyRatio > 0.28 && (preset.id == "agfa_vista" || preset.id == "fuji_chrome") {
+                s += 6
+                reason = "天空占比高，正片色彩更通透"
+            }
+            if l < 0.20 && preset.id == "cinestill_800t" {
+                s += 10
+                reason = "低照度场景，800T 冷调光晕最对味"
+            }
+            if scene == .street && contrast > 0.20 && preset.id == "ilford_hp5" {
+                s += 7
+                reason = "明暗反差强，黑白银盐更有故事感"
+            }
+            // 摄影师偏好小幅加权
+            if AIPhotographer.byId(photographerId).defaultFilterId == preset.id { s += 3 }
+
+            scored.append((preset, s, reason))
+        }
+
+        return scored
+            .sorted { $0.score > $1.score }
+            .prefix(3)
+            .map { FilterRecommendation(id: $0.preset.id, name: $0.preset.name, reason: $0.reason, score: $0.score) }
+    }
+
+    /// 从 CIImage 快速统计色彩特征（64×64 采样，UI 顶部原点）
+    public static func computeStats(from image: CIImage, context: CIContext) -> PhotoStats {
+        let w = 64
+        let h = 64
+        var extent = image.extent
+        guard extent.width > 0, extent.height > 0 else { return PhotoStats() }
+
+        let tiny = image
+            .transformed(by: CGAffineTransform(translationX: -extent.origin.x, y: -extent.origin.y))
+            .transformed(by: CGAffineTransform(scaleX: CGFloat(w) / extent.width, y: CGFloat(h) / extent.height))
+            .transformed(by: CGAffineTransform(scaleX: 1, y: -1).translatedBy(x: 0, y: CGFloat(h)))
+        extent = tiny.extent
+
+        var pixels = [UInt8](repeating: 0, count: w * h * 4)
+        context.render(
+            tiny,
+            toBitmap: &pixels,
+            rowBytes: w * 4,
+            bounds: CGRect(x: 0, y: 0, width: w, height: h),
+            format: .RGBA8,
+            colorSpace: CGColorSpaceCreateDeviceRGB()
+        )
+
+        var sumL = 0.0
+        var sumL2 = 0.0
+        var sumWarm = 0.0
+        var sky = 0
+        var brightUpper = 0
+        var skin = 0
+        var green = 0
+        var blue = 0
+        let upperRows = Int(Double(h) * 0.4)
+        let total = w * h
+
+        for y in 0..<h {
+            for x in 0..<w {
+                let p = (y * w + x) * 4
+                let r = Double(pixels[p]) / 255.0
+                let g = Double(pixels[p + 1]) / 255.0
+                let b = Double(pixels[p + 2]) / 255.0
+                let l = 0.299 * r + 0.587 * g + 0.114 * b
+                sumL += l
+                sumL2 += l * l
+                sumWarm += (r - b)
+                let mx = max(r, g, b)
+                let mn = min(r, g, b)
+                let sat = mx > 0 ? (mx - mn) / mx : 0
+                if y < upperRows {
+                    if b > r + 0.06 && b > 0.30 && l > 0.32 { sky += 1 }
+                    if l > 0.72 { brightUpper += 1 }
+                }
+                if r > 0.34 && g > 0.20 && b > 0.12 && r > g && r > b && (r - b) > 0.05 && sat > 0.10 && sat < 0.58 {
+                    skin += 1
+                }
+                if g > r + 0.04 && g > b + 0.02 && g > 0.20 { green += 1 }
+                if b > r + 0.06 && b > g + 0.02 && b > 0.24 { blue += 1 }
+            }
+        }
+        let meanL = sumL / Double(total)
+        let variance = max(0, sumL2 / Double(total) - meanL * meanL)
+
+        var stats = PhotoStats()
+        stats.meanL = meanL
+        stats.contrast = sqrt(variance)
+        stats.meanWarm = sumWarm / Double(total)
+        stats.upperSkyRatio = Double(sky) / Double(max(1, upperRows * w))
+        stats.upperBrightRatio = Double(brightUpper) / Double(max(1, upperRows * w))
+        stats.skinRatio = Double(skin) / Double(total)
+        stats.greenRatio = Double(green) / Double(total)
+        stats.blueRatio = Double(blue) / Double(total)
+        return stats
+    }
+}
